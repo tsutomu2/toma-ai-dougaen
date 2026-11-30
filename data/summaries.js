@@ -3576,5 +3576,773 @@ window.SUMMARIES = {
       "説明文は副業講座の案内"
     ],
     "summarizedAt": "2026-11-27"
+  },
+  "yuI-dh_E3jk": {
+    "topic": "other",
+    "summary": "Fotor Agent で作った AI おばあちゃんのエンタメ動画。",
+    "points": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "9AVwRV-TiIg": {
+    "topic": "feature",
+    "summary": "AI（AIエージェント）を動かすための Mac mini のスペックと、あわせて使うアプリや周辺機器を紹介する動画。Parsec・Jump Desktop・Paseo・Orca・T3 Code などが挙げられている（BenQ 提供）。",
+    "points": [
+      "AI 用の Mac mini に必要なスペック（メモリなど）の考え方",
+      "リモート操作用の Parsec・Jump Desktop、HDMI ダミープラグ",
+      "AI エージェント用アプリ Paseo・Orca・T3 Code"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "mPY1uedu00U": {
+    "topic": "feature",
+    "summary": "無料で使える自律型AI（AI秘書）の Meta「Muse」と Google「Gemini タスク」を、同じ依頼で比べた動画。無料版で6つの依頼を試し、有料版でも同じ依頼を検証している（検証日は2026年11月24日）。",
+    "points": [
+      "一般的な業務：買い物・価格比較、図解入りの提案資料、定期配信の設定",
+      "複雑な依頼：約4,900行の売上データの集計、見積書3通の比較、動画づくり",
+      "使える量の上限、日本で使うときの注意、仕事で使える線引き"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "ll9hWDykAM0": {
+    "topic": "feature",
+    "summary": "AI「Jev」を2か月使った結果として、基礎から活用術までを解説する動画。従来の生成AIとの違い、精度を高める方法、必要なコンテキストを AI に選ばせる使い方を紹介している。",
+    "points": [
+      "Jev と従来の生成AIの違い",
+      "実践①：Jev で画像判定アプリを作る",
+      "実践②：必要なコンテキストを AI に選ばせる",
+      "AI を改善し続ける仕組みづくり"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "tNySD7d6guc": {
+    "topic": "feature",
+    "summary": "Meta の AI 秘書「Muse」が覚えている記憶の中身を無料で確かめて整える手順を紹介。個人情報を渡さずに URL を1行貼るだけで仕上がりを上げる方法と、公式の Chrome 拡張機能を動かすスイッチの場所も実際の画面で見せている。",
+    "points": [
+      "2回の利用で1万字を超えた記憶の中身を確認して整理する",
+      "URL を1行貼って、仕上がりを上げる",
+      "無料の Chrome 拡張機能が動かないときのスイッチの場所"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "hkq-1j4uN_c": {
+    "topic": "feature",
+    "summary": "Google Gemini の機能「タスク（Task）」を解説する動画。チャットとタスクの違いや使えるモデルを説明し、Muse などほかの AI 秘書ツールと比べている。",
+    "points": [
+      "Gemini に Muse のような AI 秘書の機能が加わった",
+      "チャットとタスクの違い、使えるモデル",
+      "Muse やほかの AI 秘書ツールとの比較"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "6jCr1XBMdco": {
+    "topic": "feature",
+    "summary": "Microsoft 365 Copilot でスライド作成を自動化する4つの使い方を紹介する動画。写真からスライドを作る方法や、会社のテンプレートを登録して使う方法を扱う。",
+    "points": [
+      "写真からスライドを作る",
+      "足りない情報をネットから補う",
+      "会社のテンプレートを登録して使う",
+      "上司のレビューを先に AI でやっておく"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "gTOHXT6ZdB8": {
+    "topic": "feature",
+    "summary": "無料で使える AI エージェント「Muse」で、動画・Web ページ・スライドまで作る活用法を実際の画面で解説。アプリを閉じても作業を続け、決まった時間に資料を作って届けてくれる点も紹介している。",
+    "points": [
+      "オリジナルキャラやリアルな人物の動画づくり、企画・台本・絵コンテを任せる",
+      "新機能「スペース」で案件管理アプリや Web ページを作る、PowerPoint のスライド作成",
+      "メルカリの出品準備、献立と買い物リスト、年末調整の準備、SNS 投稿文、音声づくり"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "r8INU7OVA3I": {
+    "topic": "feature",
+    "summary": "AI エージェント「Hermes Agent」の機能と使い方を解説する動画。Claude や GPT などのモデルを1つの環境で使え、作業を記憶してスキルを自動で作成・改善してくれると紹介している（Hostinger の案内あり）。",
+    "points": [
+      "デスクトップアプリの使い方",
+      "プロファイルによるメモリ管理",
+      "プラグインで機能を増やす",
+      "24時間動かす活用方法"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "KtO4hHO0204": {
+    "topic": "feature",
+    "summary": "12月から始まる ChatGPT の「Chat」と「Work」の統合を、先行ユーザーになった投稿者が実際の画面で解説。統合後の画面とモデルの選び方、共通の利用枠を説明している。",
+    "points": [
+      "統合後の画面と、モデル一覧の開き方・個別指定",
+      "「最新」を選ぶと従来のチャットに近い使い方ができる",
+      "12月からの共通利用枠と Instant",
+      "追記：従来のチャットでも思考量を上げるとトークンを消費する"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "R7hH33Q2jrQ": {
+    "topic": "feature",
+    "summary": "Claude Code と Higgsfield で AI 動画づくりを自動化する方法を20個紹介する動画。CLAUDE.md の作り方、/goal、スケジュール済みタスクなどのプロンプトも載っている。",
+    "points": [
+      "自分の動画の作り方をインタビューさせて CLAUDE.md を作る",
+      "/goal で「絵コンテの6カットが HD・16:9 で保存されている状態」まで進めさせる",
+      "スケジュール済みタスクで、毎晩決まった本数の動画を生成して1本に書き出す"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "Gnisrhmtt8k": {
+    "topic": "feature",
+    "summary": "日本でも公開された Claude 版の AI 秘書「Claude Duet」の使い方と特徴を解説する動画。グループとチャンネルでトピックを分ける使い方を紹介している。",
+    "points": [
+      "Claude Duet が日本でも使えるようになった",
+      "グループとチャンネルでトピックを分ける"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "pPwJ7PVXpeA": {
+    "topic": "feature",
+    "summary": "Anthropic のパーソナルAI「Claude Duet」を初めて使った様子を実演する動画。メールや予定の連携、スマホアプリの操作、Claude Code に作業を渡す流れを見せ、普段の Claude との使い分けも話している。",
+    "points": [
+      "始め方と、メール・予定などのコネクターの接続",
+      "今週のタスクをまとめてもらう実演",
+      "リモートコントロールで PC につなぎ、常時起動の Mac と組み合わせる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "dXH9z_cB5KM": {
+    "topic": "feature",
+    "summary": "Google AI Pro のブラックフライデー年額セールの料金と特典、Gemini 4 × Antigravity を使った感想をまとめた動画。Codex と8項目で比べ、それぞれで作った動画の作例も流している。",
+    "points": [
+      "Google AI Pro の費用と特典（セール時点の内容）",
+      "コスト・動画編集・画像生成・コーディング・会話・リモート作業・音声作成・ブラウザー操作の8項目で比較",
+      "スマホから自宅の Mac で作業したいときは Codex を使っている"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "yi301vikCF8": {
+    "topic": "feature",
+    "summary": "ノートアプリ GoodNotes の最新アップデートで、AI でノートを作れるようになったことを紹介する動画。",
+    "points": [
+      "GoodNotes の新機能：AI でノートを作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "_uQKeV3GPkM": {
+    "topic": "feature",
+    "summary": "Google Gemini の新機能「スキル」の作り方・使い方・編集方法を初心者向けに解説。よく使うプロンプトや出力ルールを保存し、チャットで「@スキル名」と打つだけで呼び出せる（旧 Gem の後継）。",
+    "points": [
+      "開き方：サイドバー ＞ その他 ＞ カスタマイズ ＞ スキル",
+      "「Gemini で作成」で作る手順と、英語表示になったときの日本語化",
+      "Google Flow 用の動画プロンプトを3パターン出すスキルを作り、猫のアニメ動画にする実演"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "XQ5Rr56pr_Q": {
+    "topic": "feature",
+    "summary": "Claude Code の新機能「Code Mode」を、同じ仕事でオンとオフにして6回測って比べた動画。得する仕事と損する仕事の見分け方と、利用制限を長持ちさせる初期設定の直し方を紹介している。",
+    "points": [
+      "30店舗の売上の仕事でオン・オフを比較",
+      "トークンが減っても損をする場合がある",
+      "自分の初期設定がどちらになっているか確かめて直す"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "1O0xZE4PkP8": {
+    "topic": "other",
+    "summary": "佐藤優さんが生成AIとのつきあい方を語るテレビ番組のダイジェスト。",
+    "points": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "GyFTmfXodkc": {
+    "topic": "feature",
+    "summary": "Amazon ブラックフライデーの4商品の画像を Meta の AI エージェント「Muse」に渡し、最安値を探させた検証動画。Muse は4点とも Amazon が最安と答えたが、人が調べ直すと iPhone Air にはより安い販売店が見つかった。",
+    "points": [
+      "Amazon へのアクセスは遮断され、Muse は他店を最大3サイト（追加で計8サイト）調べた",
+      "Amazon 限定商品や在庫状況が価格比較に影響する",
+      "AI の探索範囲のほか、保証や支払い条件の違いも自分で確かめる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "kPhAhqgrVec": {
+    "topic": "feature",
+    "summary": "Comfy Desktop Version 1.2 で画面のデザインが大きく変わり、新機能「apps」が加わったことを紹介する動画。apps を使うと、ComfyUI を開かずに定番の画像処理 AI ツールをすぐ動かせる。",
+    "points": [
+      "新しいデザインの見方（以前の機能はそのまま）",
+      "新機能 apps",
+      "Assets と Builds"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "_fA3c0-1FnE": {
+    "topic": "feature",
+    "summary": "Anthropic のパーソナルAI秘書「Claude Duet」の活用法を解説する動画。Claude Code との連携も扱っている。",
+    "points": [
+      "Claude Duet でできること",
+      "Claude Code との連携"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "fCIyRV2owKI": {
+    "topic": "feature",
+    "summary": "視聴者のコメントから、Muse の具体的な使い方20件を紹介する動画。おでかけの計画、運動、趣味、家事と仕事、ほかの AI との組み合わせに分けて見せている。",
+    "points": [
+      "真似しやすい3つ：毎日の数字の記録、締切の台帳、予定の組み替え",
+      "ディズニー当日の計画や、見逃し配信の締切の管理",
+      "Muse で Amazon の買い物はまだできない"
+    ],
+    "cats": [
+      "muse"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "qPx2wZh0F4M": {
+    "topic": "feature",
+    "summary": "Higgsfield に来た動画生成AI「MAGI-2」（Sand AI 製）を、Seedance 2.5 と同じプロンプト・同じ設定（1080p・16:9・音あり）の6つのお題で作り比べた動画。",
+    "points": [
+      "MAGI-2（1080p）：10秒25クレジット／30秒75クレジット",
+      "Seedance 2.5（1080p）：10秒160クレジット／30秒480クレジット",
+      "比較全体で MAGI-2 は240、Seedance 2.5 は1,536クレジット使った"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "JXcry9k04C4": {
+    "topic": "feature",
+    "summary": "ChatGPT の具体的な活用方法を、例つきで5つ紹介する動画。",
+    "points": [
+      "調べ物・調査",
+      "悩み相談",
+      "画像生成",
+      "スケジュール"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "Bm05kav-WFo": {
+    "topic": "feature",
+    "summary": "Claude で作ったアーティファクトを、Mac や Windows に「アプリとしてインストール（Install as app）」できるようになった新機能を解説。実際にタイマーを作って Windows に入れて試している。",
+    "points": [
+      "自分のアイコンと窓で開けるアプリになり、Claude とコネクタを使える",
+      "許可の3段階と、使える条件",
+      "実演：タイマーを作る・直す・AI 入りにする"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "DWh8nrlFqxk": {
+    "topic": "feature",
+    "summary": "日本でも使えるようになった Claude Duet の始め方を、招待メールからアプリの設定まで実際の画面で紹介。最初に聞かれること、つなぐアプリ、Muse との使い分けを説明している。",
+    "points": [
+      "ウェイトリストの登録からアプリのサインインまでの手順",
+      "説明の画面6枚で聞かれること（2種類のコンピューター、承認）",
+      "つないだアプリの引き継ぎと、つなぐ前に確かめること"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "zxsHbnK4fcU": {
+    "topic": "feature",
+    "summary": "無料の個人アカウントでもできる Gemini のカスタマイズ設定を解説する動画。パーソナル インテリジェンスの3つの設定と、Gem に代わる新機能「スキル」、ノートブック連携を扱う。",
+    "points": [
+      "メモリーの設定と一時チャットの使い分け、アプリ連携、カスタム指示",
+      "スキルの作成と重ねがけ、自動使用をオフにする設定",
+      "ノートブックに専用ルールを持たせ、複数を呼び出して使う"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "Zv7bv8dmZG4": {
+    "topic": "feature",
+    "summary": "Claude に追加された「ホワイトボード」（ベータ版）の基本操作と、会議の書き起こしを使った実践の流れを解説。Pro 以上の有料プランで、Web・デスクトップ・スマホアプリから使える。",
+    "points": [
+      "会議の書き起こしを渡して、アイデアを付箋で整理する",
+      "話し合えていない穴を探す",
+      "次の会議の企画書を作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "cpNl0NNn5y0": {
+    "topic": "feature",
+    "summary": "日本に上陸した Anthropic のパーソナルAIエージェント「Claude Duet」の仕組み・画面・料金と、iPhone での実機テストをまとめた動画。Muse・dots・Grok Bot・Gemini Task との5社比較もしている。",
+    "points": [
+      "先回りで動く仕組み",
+      "iPhone で4つ頼んでみた結果（資料作成など）",
+      "おすすめは「Claude Code の司令塔」としての使い方"
+    ],
+    "cats": [
+      "claude",
+      "new"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "z1FjY3urkvw": {
+    "topic": "feature",
+    "summary": "設備・制御（PLC）の仕事向けに、投稿者が AI で自作した4つのツールと、その作った理由を紹介する動画。",
+    "points": [
+      "PLC AI：仕様書を入れると、足りない所を AI が聞いて回路のベースを作る",
+      "ラダーカルテ：回路を入れると、危ないところを危ない順に出す",
+      "PLC ポケットシミュレータと FA ワールド：ラダーや設備停止の対応を練習する場",
+      "仕上げと確かめは人が行う"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "3WhODUWJTnQ": {
+    "topic": "feature",
+    "summary": "Gemini Notebook の新機能「サイト」の仕組みと、仕事での活用事例4つを紹介する動画。資料からダッシュボードや管理表が作れる。",
+    "points": [
+      "新機能「サイト」の基本的な仕組み",
+      "資料からダッシュボードや管理表を作る",
+      "仕事での活用事例4選"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "ll6XluMGSkg": {
+    "topic": "feature",
+    "summary": "Google の AI エージェント「Google Antigravity」のデスクトップアプリ（Antigravity App）の使い方と新機能、活用事例を紹介する動画。Gemini 4 Carbon・Gemini 4 Neon が搭載されている。",
+    "points": [
+      "Antigravity App のインストールと使い方",
+      "新機能：ボイスモード、内蔵ブラウザ、非エンジニアでも使いやすい画面",
+      "ゲーム・アプリ・動画・スライド資料などの活用事例"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "saQ6ofQjcuE": {
+    "topic": "feature",
+    "summary": "3D 生成AI「Tripo AI」の新機能「スマートメッシュ」を検証する動画。AI がきれいな四角形ポリゴンを自動で作る機能で、Meshy との品質比較や Blender との連携も紹介している。",
+    "points": [
+      "スマートメッシュ、Mesh Edit（部分再生成）、スマート UV",
+      "リギングとアニメーション、パーツ分割",
+      "Meshy との生成品質の比較、Blender 連携"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "niUDdgw-VlE": {
+    "topic": "feature",
+    "summary": "Claude の「Connectors」と「Skills」をひとつにまとめた新機能「Plugins」を紹介する動画。1万種類を超えるプラグインを1つのページで探して追加でき、Free プランから使える。",
+    "points": [
+      "サイドバーの「Customize」が「Plugins」に名前を変更",
+      "3つのタイプ：データ連携のみ／専門スキルのみ／連携＋スキルのパッケージ型",
+      "スキルはチャットの「+」か「/」で呼び出す"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "qt2W10qxw9w": {
+    "topic": "feature",
+    "summary": "Claude の新機能で、無料でもかんたんにアプリを作れるようになったことを解説する動画。小さな業務ツールは Claude で作れると紹介している。",
+    "points": [
+      "Claude の新機能でアプリを作る",
+      "小さな業務ツールを Claude で作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "3CWsbosVkT8": {
+    "topic": "feature",
+    "summary": "Orca の10〜11月の新機能と、11月19日にベータで入った AI 秘書「Bots」の使い方を実際の画面で紹介する動画。",
+    "points": [
+      "新機能：チャットの画面、たくさん並べて動かす人向けの機能",
+      "Bots を作って頼む、外から頼む、テンプレートを使う",
+      "注意：パソコンが起きている間だけ動く／合鍵を渡していることになる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "KF-HxqzvQcY": {
+    "topic": "feature",
+    "summary": "Claude Code に入れると便利な、GitHub のプラグインを15個紹介する動画。",
+    "points": [
+      "GitHub で公開されている Claude Code 用プラグイン TOP15"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "TRSap5eo-0s": {
+    "topic": "feature",
+    "summary": "Gemini Notebook の新機能「Site」を紹介する動画。資料から Web サイトを生成できる。",
+    "points": [
+      "Gemini Notebook の資料から Web サイトを作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "D5DM0WGL30w": {
+    "topic": "feature",
+    "summary": "日本の App Store 無料ランキングで1位になった Meta のパーソナルAIエージェント「Muse」について、何ができるか・人気の理由を解説し、日本語のお願いを3つ試した動画。",
+    "points": [
+      "ブラウザーを動かして調べる・フォームに入力する・メールを書くなどを代わりに進める",
+      "使う場所：iPhone・Android のアプリ、ブラウザー、WhatsApp",
+      "実演：出張の調べもの、予定、画像"
+    ],
+    "cats": [
+      "muse"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "eb8_GN7JN3A": {
+    "topic": "feature",
+    "summary": "Claude Code でのプロジェクト管理に HTML ダッシュボードを取り入れ、AI と全体像・ゴール・現在地点をそろえる方法を紹介する動画。",
+    "points": [
+      "提案がずれる原因は、AI と自分の持っている情報の違い",
+      "Markdown・Excel・Notion で感じた使いづらさと、HTML を選んだ4つの理由",
+      "ダッシュボードの更新を /daily スキルに組み込む"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "_pjENu8_gVo": {
+    "topic": "feature",
+    "summary": "Claude のアーティファクトで作ったツールを、Mac・Windows のデスクトップアプリにできる新機能「Install as app」（ベータ版）を解説。無料プランを含む全プランが対象と紹介している。",
+    "points": [
+      "自作アプリを実際に入れて、自動更新まで試す実機デモ",
+      "Anthropic 社員のアプリ事例と現場での使いどころ",
+      "3段階の権限のリスクと、運用上の制約"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "aQaScSKtt7w": {
+    "topic": "feature",
+    "summary": "Meta Muse で AI 漫画を描き、Instagram に投稿するまでの流れを解説する動画。画像生成は Muse Image で、日本語の文字化けがないと紹介している。",
+    "points": [
+      "漫画専用のサイドチャットを作り、主人公の設定や絵柄、過去の修正をまとめる",
+      "気に入った絵や表情を残したまま、直してほしい所を伝える",
+      "4コマ漫画と全10ページの漫画を作る実演"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "CAWXxEhaqmY": {
+    "topic": "feature",
+    "summary": "話題の AI エージェント「Meta Muse」を仕事で使うときの活用事例と、任せる仕事の選び方を紹介する動画。",
+    "points": [
+      "Meta Muse の仕事での活用事例",
+      "AI エージェントに任せる仕事の選び方"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "-27adLxi6CY": {
+    "topic": "feature",
+    "summary": "Meta の無料 AI エージェント「Muse」の新機能「スペース」で、自分専用の業務アプリを作る方法を解説。プログラミングなしで、普段の言葉で話しかけるだけで作れる。",
+    "points": [
+      "取引先の案件・請求管理の画面を作る",
+      "出張の行程表を作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "5VsRFy-XkyY": {
+    "topic": "feature",
+    "summary": "Claude Code がトークンを消費する仕組みと、節約する8つの使い方を解説する動画。指示を送るたびにそれまでのやり取りを全部送り直すので、セッションが長いほど多く使う。",
+    "points": [
+      "タスクが変わったら新しいセッションにする",
+      "2回直してダメなら指示し直す／長くなったら引き継ぎを作ってもらう",
+      "作る前にプランモードを使う",
+      "キャッシュの仕組み：1時間空いたら新しいセッションにする"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "Pab7GyVir-A": {
+    "topic": "feature",
+    "summary": "画像生成AIも動画生成AIも使わず、Claude Code だけで絵本のような水彩風アニメを作る方法を紹介。GitHub で公開されているキット「ClaudeAnimationBase」と、絵を描くプログラム（p5.js・p5.brush）を使う。",
+    "points": [
+      "道具：ClaudeAnimationBase（MIT ライセンス）",
+      "始め方：Claude Code に URL を見せて聞く",
+      "自分のキャラクターを作って動かす"
+    ],
+    "cats": [
+      "claude",
+      "charanime"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "XCF3Psj6uJE": {
+    "topic": "feature",
+    "summary": "Meta の AI「Muse」をポイ活係にする方法を iPhone で実演。毎朝7時に、ポイントサイトの新着と終了間近のキャンペーンを一覧で届けてもらう。ログインやパスワードは渡さず、誰でも見られるページだけを見る。",
+    "points": [
+      "新着と終了間近の一覧を作る",
+      "自分専用の「ポイ活ノート」を作る",
+      "毎朝7時に届くようにする",
+      "買う予定の物や旅行の予約から探す／やってはいけないこと"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "m5zOzxOPT7I": {
+    "topic": "feature",
+    "summary": "世界のクリエイターの紹介動画13本の文字起こしをもとに、Muse の主要機能トップ20と、すごい使い方トップ20をまとめて紹介する総集編。",
+    "points": [
+      "Muse の主要機能トップ20",
+      "すごい使い方トップ20"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "gbDCLIm1gLg": {
+    "topic": "feature",
+    "summary": "Meta の AI「Muse」に仕事を30個頼んでみた検証動画。30個のうち22個で「それは他のAIに頼んで」と返ってきたという。",
+    "points": [
+      "画像・音楽・動画・声・翻訳・調べもの・文章で、どの AI をすすめられたか",
+      "文字入りのサムネを実際に作ってもらった結果",
+      "Muse が最後までやり切ると言った仕事"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "v5p8htWlb4E": {
+    "topic": "feature",
+    "summary": "Grok Bot・Muse・Claude の3つを使い込んでいる経営者に、使い分けを聞く動画。Grok Bot は指示を待たずに24時間進めるタイプ、Muse では Instagram の運用を自動にした例が語られている。",
+    "points": [
+      "Grok Bot：指示を待たずに24時間進める",
+      "Claude：エースだが、部下同士が会話できないチーム",
+      "Muse：インスタ運用を自動にして、2週間でフォロワーが約1000人増えた例"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "0MRcUcJQpqM": {
+    "topic": "feature",
+    "summary": "今週公開された AI エージェントや AI ツールのリリース・更新情報をまとめた動画。Claude Duet の日本展開や、Claude のデスクトップアプリ生成機能、動画生成AI「MAGI-2」などを紹介している。",
+    "points": [
+      "Claude Duet の日本展開、Claude のデスクトップアプリ生成機能",
+      "動画生成AI「MAGI-2」、Z.ai の「GLM-5.4」",
+      "Claude Code の3つの新機能、ChatGPT と Antigravity の新機能"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "ZMOqZH8vyq8": {
+    "topic": "feature",
+    "summary": "デスクトップアプリの「Code」タブだけで作れる Claude Code のスキルを、4つのレベルに分けて20個紹介する動画。プログラミングは不要。",
+    "points": [
+      "スキルの作り方は3ステップ",
+      "Fable 5.2 と Opus・Sonnet の使い分け",
+      "例：頭の中を書き出して「今日やること」に整理、散らかったフォルダの整理"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "8rEVJkO38xU": {
+    "topic": "feature",
+    "summary": "商品写真1枚で加工・値付け・SNS 文の作成までできる Meta Muse の機能を、市場価格を調べて貯める仕組みに作り変えた実演動画。",
+    "points": [
+      "スペース・サイドチャット・トリガーの3層で、値付けの根拠を台帳に貯める",
+      "ポーチの値付け診断と「出店1週間前トリガー」の実演",
+      "人が担う3つの線引き"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "dvRw3embrVk": {
+    "topic": "feature",
+    "summary": "DomoAI の「InkoAI Agent」で、チャットに書いたアイデアを AI 動画にする方法を実演（DomoAI 提供）。四季の実写風 Vlog と、60秒のアニメを作っている。",
+    "points": [
+      "15秒と指定して Vlog を作り、チャットで主人公の服装を変える（仕上がりは16秒）",
+      "60秒アニメ：絵コンテを確認し、キャラと背景を用意、6枚のキーフレームを動画にしてまとめる",
+      "生成前にクレジットを確認する。素材の生成数には上限がある"
+    ],
+    "cats": [
+      "new",
+      "charanime"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "4J1mPzQoo1Y": {
+    "topic": "feature",
+    "summary": "OiiOii のエージェントで、女の子3人の日常ショートアニメ全3話（各59秒）を作った動画。4本の動画をつないだ仕組みや、チャットでの修正、うまくいかなかった箇所もまとめている。",
+    "points": [
+      "企画と脚本は0クレジットで進められる",
+      "絵と動画をチャットで直す",
+      "使用モデルは Seedance 2.5・720p（1秒あたり22クレジット）",
+      "3話がそろうまで、作り直しを含めて3時間6分"
+    ],
+    "cats": [
+      "charanime",
+      "seedance"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "gTfnudzFs28": {
+    "topic": "other",
+    "summary": "1週間の AI ニュースをまとめた動画（ChatGPT の使用量の数え方の変更など）。",
+    "points": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "r7oS8Jkgn3w": {
+    "topic": "feature",
+    "summary": "Claude Artifacts で、スライド・モーション・ホワイトボード・データの4つを使ってみたライブ配信。後半では GPT-6.2 の使用量の集計の変更も確認している。",
+    "points": [
+      "ホワイトボードにカフェメニューの候補を並べて見比べる",
+      "12か月分の売上をグラフにして、月ごと・お店ごとに見る",
+      "スライドとモーションを作ってみる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "Bnre9TbUk4U": {
+    "topic": "feature",
+    "summary": "Google ドライブと Gemini Notebook を組み合わせて、スマホのスキマ時間で勉強する方法を紹介する動画（50代からの学び直し向け）。",
+    "points": [
+      "Google ドライブ × Gemini Notebook で勉強する",
+      "積ん読や資格の勉強に使う"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "UKXQgM76v7k": {
+    "topic": "feature",
+    "summary": "NotebookLM が「Gemini Notebook」に名前を変えてから変わった5つの点と、戸惑いやすいところを実際の画面で紹介する動画。",
+    "points": [
+      "コードを動かして、資料から表・グラフ・Excel を作る（まず一部のプランから）",
+      "Gemini アプリからノートを開く。チャットで「@Gemini Notebook」と書いて使う",
+      "使える量の数え方、Studio の新機能、11月に加わった「サイトを作る」機能"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "HD2Mwiq6ipE": {
+    "topic": "other",
+    "summary": "堀江貴文さんと深津貴之さんの過去の対談の切り抜き。",
+    "points": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "coAPPtoE_vQ": {
+    "topic": "feature",
+    "summary": "Claude Code・Codex・Gemini（Antigravity）などを1つの画面でまとめて動かせる無料アプリ「T3 Code」を、Windows へのインストールから基本の使い方まで解説する動画。",
+    "points": [
+      "Claude にツールを作らせ、画像は Codex、レビューは別の AI に任せて、ボタンでコミットする",
+      "同じ仕事を3つの AI に同時に頼む「並列」",
+      "入れたら、まず権限を「要承認」にするのがおすすめ"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "Sh0C_9BTWjM": {
+    "topic": "feature",
+    "summary": "AI 秘書「Muse」とは何か、使い方を初心者向けにやさしく解説する動画。お店探しを頼む例を見せている。",
+    "points": [
+      "Muse に頼めることを知る",
+      "お店探しを頼み、候補からお店を選ぶ"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "5uN4agCg3ks": {
+    "topic": "feature",
+    "summary": "AI 秘書4つ（Meta の Muse・Anthropic の Claude Duet・ChatGPT の dots・X の Grok Bot）を比べた動画。投稿者のアカウントで今使えるかを確かめ、公式ページの料金を見せている。",
+    "points": [
+      "4つそれぞれが日本で今使えるか、料金はいくらか",
+      "Muse に秘書の仕事を頼む：毎朝届ける・調べて表にする・送る前に聞く",
+      "Claude Code や Codex との違いと、選び方"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "wZacJ03YyS0": {
+    "topic": "feature",
+    "summary": "Gemini の無料枠の変更を受けて、無料のまま3つの AI を使い分けて仕事を回す方法を紹介する動画。",
+    "points": [
+      "Gemini の無料枠の変更",
+      "無料のまま3つの AI を使い分ける"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "htJNdUYi8Xk": {
+    "topic": "feature",
+    "summary": "Gemini のスキルに、Google ドライブのファイルや Gemini Notebook のノートブック、Google フォトの写真を入れられるようになった新機能を解説（2026年11月16日の公式ブログ）。元の資料を直すと、スキルにもすぐ反映される。",
+    "points": [
+      "つなぐのは「毎週直している資料1個」だけにする",
+      "元を1か所直して、スキルの答えが変わるかを1回確かめる",
+      "まだ画面に出ていない人は、頼むたびにそのファイルを付ける"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "J0eF2PTPDm4": {
+    "topic": "feature",
+    "summary": "見ていない間も自分で動き続ける ChatGPT の新機能「dots」について、使う前にやっておきたい3つの設定と、実際に仕事を3つ任せた結果をまとめた動画。Plus にも順次使えるようになり始めている。",
+    "points": [
+      "3つの設定：勝手に送らせない・アプリは必要最小限・学習に使わせない",
+      "ネタ探しを丸投げすると、1分ほどで出どころ付きの表が返ってきた",
+      "チャンネルの好みを覚えさせる、毎朝ニュースを届けさせる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "nCOKF4zr63s": {
+    "topic": "feature",
+    "summary": "Higgsfield で使える音付きの動画生成AI「MAGI-2」の使い方と、Seedance 2.5 との比較を紹介する動画。Seedance よりかなり安いとしている。",
+    "points": [
+      "プロンプトや画像から映像を作る",
+      "静止画2枚から動画を作る",
+      "映像と音声のシンクロ具合を Seedance 2.5 と比べる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "nAS-GSBMwQM": {
+    "topic": "feature",
+    "summary": "xAI の AI エージェント「Grok Bot」が、買い物代行としての使い方を打ち出したことを紹介する動画。リストを送ると AI がセールを探して比べ、ユーザーの OK で注文まで進める。",
+    "points": [
+      "買い物リストを送って、セールを探して比べてもらう",
+      "注文はユーザーが OK してから進む",
+      "Grok Bot は月30ドルの Premium 以上のプランで使う機能。ブラックフライデーの特典は12月2日まで"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "Ip_7pt7-PVI": {
+    "topic": "feature",
+    "summary": "Grok Bot で調査係を作り、毎週の調べものを任せる設定を実演する動画（Grok の使い方の基本③）。",
+    "points": [
+      "Grok Bot を作成する（Premium で始める）",
+      "ルーティンを設定して、調べものが届くようにする"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "0dct3-sX634": {
+    "topic": "feature",
+    "summary": "Grok の基本操作と、X の投稿検索、画像・動画・ポッドキャストの作り方を実際の画面で解説する動画（Grok の使い方の基本②）。",
+    "points": [
+      "画面の見方と設定の基本",
+      "X で困りごとの投稿を探す",
+      "画像・動画・ポッドキャストを作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "3P612TUni6Q": {
+    "topic": "feature",
+    "summary": "ChatGPT を無料プランのまま、パソコンのブラウザで事務の仕事に使う方法を12個、実際の画面で見せる初心者向けの動画。",
+    "points": [
+      "最初にやる設定（学習オフ・メモリ・一時チャット）とカスタム指示",
+      "仕事のメール、ウェブ検索と出典の確かめ方、スクショでエラー解決、PDF の要点と期限",
+      "議事録からやることリスト、領収書の写真を表に、200行の Excel の集計・グラフ"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "lZNPtZk9ci4": {
+    "topic": "other",
+    "summary": "説明文が副業講座の案内だけで、内容が確認できない動画。",
+    "points": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "NKo8RRq2IZ8": {
+    "topic": "other",
+    "summary": "AI と人間の役割についての意見を話す動画。",
+    "points": [],
+    "summarizedAt": "2026-11-30"
+  },
+  "KDAriicjgys": {
+    "topic": "feature",
+    "summary": "移動中にスマホから文字で Grok Bot に頼んでおく使い方を3つ、頼み方の例文つきで紹介する動画。公式の案内をもとにした例で、すべてを実機で試したものではないとのこと。",
+    "points": [
+      "調べて、比べて、2つに絞ってもらう",
+      "「共有」で「これ、あとで」を預ける",
+      "帰ってから読む資料を、短いメモにしておいてもらう"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "jxUr-8MY4EU": {
+    "topic": "feature",
+    "summary": "使っていないサブスクの解約を、Grok Bot に手順を手伝ってもらいながら進める使い方を、頼み方の例文と実例つきで紹介する動画。",
+    "points": [
+      "「手順は AI に、判断は自分に」という考え方",
+      "解約の手順を Grok Bot に手伝ってもらう",
+      "長く使ってきたアプリの見直しにも広げる"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "MmGHauQ0sj8": {
+    "topic": "feature",
+    "summary": "Claude のスキルに Seedance のプロンプトを書かせ、Nano Banana Pro の参照画像からグミの UGC 動画広告を作る手順を解説する動画（NovoAds を使用）。",
+    "points": [
+      "Claude Code にリポジトリを渡して設定してもらう",
+      "NovoAds のアカウントと API キーを用意する",
+      "products フォルダに商品を置き、スキルが動画のプロンプトを作る"
+    ],
+    "summarizedAt": "2026-11-30"
+  },
+  "upXSTDFzh2U": {
+    "topic": "feature",
+    "summary": "Claude Skills を設定し、Seedance 2.5 で香水の UGC 動画広告を、参照画像・音楽・字幕付きで作る手順を解説する動画（NovoAds を使用）。",
+    "points": [
+      "NovoAds のアカウントと API キーを用意して、ローカルに設定する",
+      "Claude がプランを立て、5枚の画像を作る",
+      "商品画像から、シーン・セリフ・音楽・字幕のある動画広告にする"
+    ],
+    "summarizedAt": "2026-11-30"
   }
 };

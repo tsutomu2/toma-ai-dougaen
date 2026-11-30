@@ -1,7 +1,7 @@
 // AI用語集。「用語集」タブに表示する。Claude が更新する。
 // cat: カテゴリ / kana: 読み / toma: とーまくんのひとこと（短く） / body: 説明 / match: 動画のタイトル・要約から探すときの言葉
 window.GLOSSARY = {
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-11-30",
   "cats": ["きほん", "使い方のコツ", "エージェント・開発", "画像・動画づくり", "料金・設定", "サービス名"],
   "terms": [
     { "term": "生成AI", "kana": "せいせいエーアイ", "cat": "きほん",
@@ -151,6 +151,14 @@ window.GLOSSARY = {
     { "term": "Meta Muse", "kana": "メタ ミューズ", "cat": "サービス名",
       "toma": "予約や買い物までしてくれる、Meta の無料AIだよ。",
       "body": "Meta のパーソナルAIエージェント。日本では2026年10月から使える。自分専用の画面を作る「スペース」や、決まった時間に動く機能がある。",
-      "match": ["Muse"] }
+      "match": ["Muse"] },
+    { "term": "Claude Duet", "kana": "クロード デュエット", "cat": "サービス名",
+      "toma": "メールや予定をみてくれる、Claude の AI 秘書だよ。",
+      "body": "Anthropic のパーソナルAIエージェント。2026年11月に日本でも使えるようになった。メールや予定などのアプリをつないで仕事を頼め、Claude Code に作業を渡すこともできる。",
+      "match": ["Claude Duet", "Duet"] },
+    { "term": "MAGI-2", "kana": "マギ ツー", "cat": "サービス名",
+      "toma": "音つきの動画を安く作れる、新しい動画AIだよ。",
+      "body": "Sand AI の動画生成AIモデル。Higgsfield で使える。Seedance 2.5 よりかなり少ないクレジットで作れると紹介されている。",
+      "match": ["MAGI-2"] }
   ]
 };
