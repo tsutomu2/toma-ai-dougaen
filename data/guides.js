@@ -2,7 +2,7 @@
 window.GUIDES = {
   "seedance": {
     "title": "Seedance 2.5 で動画を作る方法まとめ",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "intro": "直近30日間の日本語動画で紹介されていた作り方を、共通する流れにまとめました。Seedance 2.5 は単体よりも、Higgsfield・DomoAI・Loova・TapNow などの制作サービスの中で使う紹介が中心です。",
     "sections": [
       {
@@ -53,6 +53,7 @@ window.GUIDES = {
           "Dreamina の利用規約は原則、私的・非商用向け。案件に使う前に規約を確認する",
           "同じ Seedance 2.5（720p）でもサービスによって秒単価が違い、Topview は約19円／秒、他社は約25〜57円／秒という比較がある（PR）",
           "Higgsfield の新モデル MAGI-2 は 1080p・10秒で25クレジット（Seedance 2.5 は160クレジット）。同じプロンプト・同じ設定の6つのお題で作り比べた例がある",
+          "MAGI-2 を Seedance 2.5・Kling 4.0・MiniMax H3 と4つのジャンルで比べ、1分・10分・30分作ったときの費用を試算した動画もある（PR）",
           "OiiOii で Seedance 2.5（720p）を使うと1秒あたり22クレジット、という例がある"
         ]
       }
