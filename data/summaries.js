@@ -4833,5 +4833,246 @@ window.SUMMARIES = {
       "個人アカウントの Gem は11月17日にスキルへ移って見るだけになり、12月17日にアプリから消える。付けていたファイルは先にダウンロード"
     ],
     "summarizedAt": "2026-12-01"
+  },
+  "G4g6znBfeKw": {
+    "topic": "feature",
+    "summary": "Google の開発ツール Antigravity を、新モデル Gemini 4 Neon と組み合わせて使い、実際にゲーム風のアプリ開発を進める様子を見せる実演動画。",
+    "points": [
+      "最新の Antigravity で開発する流れを画面で実演",
+      "Gemini 4 Neon を使ったときの変化を紹介",
+      "題材は Antigravity でゲームを作ってみる企画"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "wcP2A5WvhaA": {
+    "topic": "feature",
+    "summary": "Gemini の「スキル」が Google ドライブ・カレンダー・Gmail・Gemini Notebook と横断連携できるようになったことを受け、中小企業の実務をどこまでスキル化できるかを6パターンで検証する動画。",
+    "points": [
+      "スキルの基本（@呼び出し・自動適用・重ね掛け）と Gem からの移行スケジュール",
+      "就業規則の根拠付き回答、見積返信の下書き、朝の3アプリ点検、日程調整などを実演",
+      "ドライブの原本を直接つなぐ方法と Gemini Notebook の使い分けを整理"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "ITJCB3OlYFA": {
+    "topic": "feature",
+    "summary": "BytePlus の画像生成AI「Seedream 5.5」で作った画像だけを使い、オリジナルキャラの「動く漫画」を作った制作記録。44カット・1分50秒を約600枚・約20ドルで作っている（BytePlus 提供）。",
+    "points": [
+      "1枚の絵をキャラ・背景・炎・文字・吹き出しのレイヤーに分けて生成",
+      "レイヤーを Blender で重ねて動かす",
+      "画像生成も Blender の組み立ても Claude Code に言葉で頼み、API 経由で進めた"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "WkXGm-_yU08": {
+    "topic": "feature",
+    "summary": "Grok Bot を AI 動画編集（Premiere）に使うための設定を紹介する動画。説明文に詳しい手順はなく、内容はタイトルとタグからわかる範囲にとどまる。",
+    "points": [
+      "Grok Bot の設定を公開",
+      "Premiere での AI 動画編集が題材",
+      "Codex や Claude Code と比べた使い方"
+    ],
+    "cats": [
+      "grok"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "ERCdwGVjW0Q": {
+    "topic": "feature",
+    "summary": "Microsoft Copilot の新機能「対話型スライド」の使い方と活用方法を解説する動画。",
+    "points": [
+      "Copilot と対話しながらスライドを作る新機能",
+      "基本の使い方から活用方法まで解説"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "jIXmZ8HhP44": {
+    "topic": "feature",
+    "summary": "Google Antigravity の利用規約が12月1日に書き直され、Claude Code や Codex など他の AI エージェントから Antigravity を呼び出す使い方が認められたことを解説する動画。",
+    "points": [
+      "他の AI から Antigravity を呼ぶ使い方が規約上 OK に",
+      "今も規約違反になる使い方を整理",
+      "違反しても止まるのは Antigravity だけで、Google アカウント全体には影響しないと明記"
+    ],
+    "cats": [
+      "gemini",
+      "claude"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "SU-dHurzPRE": {
+    "topic": "feature",
+    "summary": "11月下旬に Anthropic が公開した Claude の新機能をまとめて紹介する動画。ノーコードでデスクトップアプリを作れる「Install as app」と、プルリクエストの確認・修正・承認まで AI が担う「Claude Ship」を取り上げる。",
+    "points": [
+      "Install as app：ノーコードでデスクトップアプリを作成",
+      "Claude Ship：PR の確認・修正・承認を AI が代行（自社チームでマージ数2倍と公表）",
+      "Google ドライブを Claude 内で扱う「ファイルブラウザ」はテスト中との報道（未確定）"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "WjQ0oxxcTxI": {
+    "topic": "feature",
+    "summary": "Gemini Notebook（旧 NotebookLM）の「メモ」がそのままソースとして使えるようになった新機能を、5つの実践事例で解説する動画。",
+    "points": [
+      "作ったメモを編集できるソースとして使える",
+      "社長の考えや自社方針をメモにして、AI の答えを自社仕様に寄せる",
+      "メモの切り替えで答えがどう変わるかを検証し、使う前の注意点4つも紹介"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "onqDBySNWg0": {
+    "topic": "feature",
+    "summary": "Chrome 拡張機能「Muse from Meta」を入れて、Meta Muse にブラウザ操作を任せる方法を、導入から実際の画面で解説する動画。",
+    "points": [
+      "開いているページの内容を Muse に聞いたり、note の記事作成を頼んだりできる",
+      "自分の Chrome を操作する「外部ブラウザ」と、Muse のクラウドで操作する「内部ブラウザ」の2つ",
+      "画面を見ながら進めたいか、席を離れて任せたいかで使い分ける"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "r9kO6KblB_A": {
+    "topic": "other",
+    "summary": "Muse を使って相性占いをして遊ぶライブ配信。",
+    "points": [
+      "Muse で相性占いを試すライブ配信"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "74_Qd36kOMc": {
+    "topic": "feature",
+    "summary": "Sand AI が11月下旬に公開した動画生成AI「MAGI-2」の概要・使い方・得意不得意を解説する動画。テキストや参照画像から最大30秒・1080p の音声付き動画を一度に作れる。",
+    "points": [
+      "画像から動画生成のランキングで1位",
+      "複数の参照素材を使った生成や、カメラアングル・視点の切り替えの自動補完",
+      "無料で使う方法と、実際に作った動画で得意・苦手な表現を紹介"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "59Dw5o5mfHY": {
+    "topic": "feature",
+    "summary": "Meta のプライベート AI エージェント「Muse」を、チャット AI や他社製品との違い、6つの機能、安全に動かすための仕組みまで約32分で解説する動画。",
+    "points": [
+      "公式スマホ画面で Muse でできる6つの機能と使い方を紹介",
+      "OpenClaw など他社6製品との比較",
+      "Sentinel や代理トークンなど安全のための6つの設計と、第三者検証で見えた限界"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "Gn8myNIpDxc": {
+    "topic": "feature",
+    "summary": "Claude Duet を使って Premiere での動画編集を自動化する使い方を紹介する動画。説明文に詳しい手順はなく、内容はタイトルとタグからわかる範囲にとどまる。",
+    "points": [
+      "Claude Duet で動画編集を自動化",
+      "Claude Code と Premiere を組み合わせた使い方"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "jyZKDuJAbpk": {
+    "topic": "feature",
+    "summary": "Gemini と Google Keep をつないで使う方法を20個まとめた動画。Keep に書いておくだけで、毎朝 Gemini から報告が届くようにする設定も紹介する。",
+    "points": [
+      "最初に1回だけ Keep とつなぐ設定",
+      "リスト作成・メモの追加・メモを読んでから答える使い方",
+      "毎朝の報告（繰り返し）と、Keep を毎回読ませるスキルを「@」で呼ぶ方法"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "SzmuMuEL0Cg": {
+    "topic": "feature",
+    "summary": "Adobe MAX 2026 で発表された機能も含め、Photoshop の生成AI機能をデザイン制作でどう使うかを作例とともに紹介するアドビ公式セッション。",
+    "points": [
+      "合成・レタッチ・背景制作に生成AIを使う",
+      "バリエーション展開など、すぐに使える活用例",
+      "2027年2月28日までの期間限定公開"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "b__P25ZM8ps": {
+    "topic": "other",
+    "summary": "ホリエモン AI 学校の受講者3人と統括事業部長に AI の活用法を聞いたインタビューの切り抜き動画。",
+    "points": [
+      "60歳の営業マンが資料作りを6時間から30分に",
+      "議事録や営業ツールの自動化の事例"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "2QSVGM2Nro8": {
+    "topic": "feature",
+    "summary": "Adobe Firefly の「Firefly ボード」を起点に、リアルで一貫性のある AI CM 動画を作るワークフローを紹介するアドビ公式セッション。",
+    "points": [
+      "企画から画像生成・動画生成までの流れ",
+      "作り物っぽさを減らし、狙った映像に近づけるコツ",
+      "2027年2月28日までの期間限定公開"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "gSriqqRWqs0": {
+    "topic": "feature",
+    "summary": "Google の Gemini 4 Neon を Claude Code から1行の命令で動かし、YouTube のキーワード調査を自動化する方法を実際の画面で解説する動画。",
+    "points": [
+      "Google AI Pro（月2,900円）で Gemini 4 Neon を使えるようにする",
+      "Antigravity を使って Claude Code から Neon を呼ぶ道具を作る",
+      "Neon にキーワードを20個出させ、検索候補で1つずつ確かめる"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "4UqMYp-f5tc": {
+    "topic": "feature",
+    "summary": "Google Workspace についている Gemini で、仕事に使えることを10個試した動画。頼んだ文は全文を画面に出している。",
+    "points": [
+      "シフト表作成・数式エラーの修正・取引先リストの空欄埋め（スプレッドシート）",
+      "Gemini Notebook で売上ダッシュボード、フォームで理解度テストを作る",
+      "見積書を Excel で受け取る、計算ツールを Google サイトにする"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "cgllsfgkJ7c": {
+    "topic": "feature",
+    "summary": "動画生成AI「Topview T1」を、Seedance 2.5 と同じ指示で4組作って比べたレビュー動画。好みでは2対2の引き分けで、使うクレジットは約4割安かった（Topview 提供）。",
+    "points": [
+      "指示どおりか・動きは自然か・顔は変わらないか・文字は崩れないかで比較",
+      "10秒あたりのクレジットは Topview T1 が22、Seedance 2.5 が37",
+      "料金と注意点も紹介"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "YIi9ilZDoIo": {
+    "topic": "feature",
+    "summary": "ChatGPT の Dots を「寝ている間に働く AI 社員」として使い、夜にリサーチや下書きを任せる方法を解説する動画。",
+    "points": [
+      "夜に任せる作業と自分でやる作業を分ける",
+      "Dots を作って自分の仕事を教え、AI が聞かずにやっていい作業をルールで決める",
+      "寝る前の依頼文と、朝の確かめ方"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "XtM5ao4w0D0": {
+    "topic": "feature",
+    "summary": "AI エンジニアと起業家が、ChatGPT を普段どう使っているかを対談形式で話す動画。",
+    "points": [
+      "ChatGPT の答え方は自分で設定できる",
+      "メモリー機能や、仕事とプライベートの使い分け",
+      "口コミを調べるなら Grok、と他の AI との使い分けも"
+    ],
+    "cats": [
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-02"
+  },
+  "rf4LgIR9B2I": {
+    "topic": "feature",
+    "summary": "Grok Bot 専用のメールアドレスにメールを転送して預け、「あとで読む」メールを整理する使い方を3つ紹介する動画。",
+    "points": [
+      "転送してためたメールの要点と期限を、チャットで一覧にしてもらう",
+      "添付つきメールから締め切り・持ち物・やることを抜き出す",
+      "週1回、期限の近いものだけを知らせてもらう（ルーティン）"
+    ],
+    "summarizedAt": "2026-12-02"
   }
 };

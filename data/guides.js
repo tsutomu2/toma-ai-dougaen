@@ -2,7 +2,7 @@
 window.GUIDES = {
   "seedance": {
     "title": "Seedance 2.5 で動画を作る方法まとめ",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "intro": "直近30日間の日本語動画で紹介されていた作り方を、共通する流れにまとめました。Seedance 2.5 は単体よりも、Higgsfield・DomoAI・Loova・TapNow などの制作サービスの中で使う紹介が中心です。",
     "sections": [
       {
@@ -54,7 +54,8 @@ window.GUIDES = {
           "同じ Seedance 2.5（720p）でもサービスによって秒単価が違い、Topview は約19円／秒、他社は約25〜57円／秒という比較がある（PR）",
           "Higgsfield の新モデル MAGI-2 は 1080p・10秒で25クレジット（Seedance 2.5 は160クレジット）。同じプロンプト・同じ設定の6つのお題で作り比べた例がある",
           "MAGI-2 を Seedance 2.5・Kling 4.0・MiniMax H3 と4つのジャンルで比べ、1分・10分・30分作ったときの費用を試算した動画もある（PR）",
-          "OiiOii で Seedance 2.5（720p）を使うと1秒あたり22クレジット、という例がある"
+          "OiiOii で Seedance 2.5（720p）を使うと1秒あたり22クレジット、という例がある",
+          "Topview の新モデル Topview T1 と Seedance 2.5 を同じ指示で4組比べた例では、好みは2対2の引き分けで、10秒あたりのクレジットは T1 が22、Seedance 2.5 が37（約4割安い）（PR）"
         ]
       }
     ],
@@ -62,7 +63,7 @@ window.GUIDES = {
   },
   "charanime": {
     "title": "自分のキャラクターを AI でアニメにする方法まとめ",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "intro": "直近30日間の日本語動画で紹介されていた作り方を、共通する流れにまとめました。とーまくんのような「決まった見た目のキャラ」を動かすときは、最初にキャラクターシートを作って、毎回それを参照させるのがどの動画でも共通のコツです。",
     "sections": [
       {
@@ -115,7 +116,8 @@ window.GUIDES = {
           "生成の前に、予想クレジット（料金）を確認してから進めると安心",
           "Claude Code ＋ Renoise MCP で、100時間かけて AI アニメを作ったノウハウを共有した動画もある",
           "Higgsfield の新しい動画モデル MAGI-2 を MCP で Claude とつなぎ、「10ドルで冬の CM を10本」と頼んで画風のちがうアニメ CM を作った例がある（PR）",
-          "画像・動画生成 AI を使わず、Claude Code と公開キット「ClaudeAnimationBase」（p5.js・p5.brush）だけで水彩風アニメを作り、自分のキャラを動かす方法もある"
+          "画像・動画生成 AI を使わず、Claude Code と公開キット「ClaudeAnimationBase」（p5.js・p5.brush）だけで水彩風アニメを作り、自分のキャラを動かす方法もある",
+          "動画生成を使わず、画像生成AI（Seedream 5.5）で1枚の絵をキャラ・背景・炎・文字・吹き出しのレイヤーに分けて作り、Blender で重ねて動かす「動く漫画」の作り方もある。44カット・1分50秒を約600枚・約20ドルで作り、生成も Blender の組み立ても Claude Code に頼んだ例（PR）"
         ]
       }
     ],
