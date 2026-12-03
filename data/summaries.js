@@ -5074,5 +5074,291 @@ window.SUMMARIES = {
       "週1回、期限の近いものだけを知らせてもらう（ルーティン）"
     ],
     "summarizedAt": "2026-12-02"
+  },
+  "yBnOyT8ffaM": {
+    "topic": "feature",
+    "summary": "Google Workspace と Gemini の12月のアップデートをまとめて紹介する動画。Gemini Notebook で資料から分析サイトを作って共有する方法などを扱う。",
+    "points": [
+      "Gemini Notebook でサイトを作成・共有する",
+      "Google フォームの回答から傾向を分析する",
+      "Apps Script のサイドパネルでコード作成、Gmail の返信候補の自動表示、Nano Banana 2.1 なども紹介"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "hRlib09G9yE": {
+    "topic": "feature",
+    "summary": "Claude と無料の3Dソフト Blender を使い、1行のお願いから3Dアニメーションを作る方法を解説する動画。画面を開かない「ヘッドレス実行」と MCP のしくみも説明する。",
+    "points": [
+      "Claude が Blender の Python（bpy）を書いて3Dアニメを作る",
+      "ヘッドレス実行と MCP の2つのしくみで、人は画面をクリックしない",
+      "AI がプレビュー画像を見てバグを直す「コンタクトシート・ループ」、モデルの使い分けと限界"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "prIvCRkh49k": {
+    "topic": "feature",
+    "summary": "ChatGPT の AI 秘書「dots」、Claude Duet、Meta の Muse の3つに同じ仕事を任せて、答えが正しいかを比べた動画。",
+    "points": [
+      "家電の5年分の費用を調べてアプリにする対決",
+      "請求書とメールの整理（詐欺・水増しの見分け）",
+      "15分後の自動巡回テストでニュースの自動まとめを比べる"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "t1QqnZA1ICU": {
+    "topic": "feature",
+    "summary": "Seedance 2.5 級といわれる動画生成 AI「MAGI-2」を実際に使い、Seedance 2 と生成結果を比べる動画。コストや、今後ローカルで動かせる可能性も解説する。",
+    "points": [
+      "Seedance の約1/7のコストで使える",
+      "Seedance 2 と同じ内容で生成して比べる",
+      "オープンソース化の予定と、旧モデル MAGI-1 をローカルで動かした結果"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "Sxxzl398_NU": {
+    "topic": "feature",
+    "summary": "ChatGPT の常駐型 AI エージェント「Dots」が、月額20ドルの Plus でも使えるようになったことを、ずんだもんが解説する動画。",
+    "points": [
+      "専用クラウドコンピューターで自動で見張って動く",
+      "支払いの ChatGPT Wallet、ログインの自動化とパスワード保護",
+      "アクティビティ画面・権限設定と、導入時の注意点"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "C2IjdS6YLEw": {
+    "topic": "feature",
+    "summary": "Meta の Muse に最初の1週間で覚えさせる10個の情報（引き継ぎ書）を、iPhone で実演しながら紹介する動画。覚えさせる前と後で答えがどう変わるかを比べる。",
+    "points": [
+      "自分のこと3つ・答え方と決まり4つ・好みと目標3つを渡す",
+      "覚えたことの確かめ方・直し方・忘れさせ方",
+      "覚えさせてはいけない物3つ"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "JSxpHToGLKM": {
+    "topic": "other",
+    "summary": "無料の3DCADソフト SolidCraft の新しい Form 機能で曲面モデリングをして、3Dプリントする手順を紹介する動画。",
+    "points": [
+      "Form 機能の基本操作",
+      "Bambu Studio へのエクスポート"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-12-03"
+  },
+  "p6e1DLPm-wI": {
+    "topic": "feature",
+    "summary": "ChatGPT の AI 秘書「dot」が Plus でも使えるようになったことと、X に投稿された実際の使い方を6種類に分けて紹介する動画。",
+    "points": [
+      "予定とお出かけ、値下がりの見張り、声での毎日の用事などの使い方",
+      "仕事の朝のまとめや、Codex と組み合わせたバグの再現",
+      "ChatGPT・Slack・通話・CarPlay から話しかけられる。Wallet はアメリカの Plus と Pro だけ"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "WVNoaL5lGuI": {
+    "topic": "feature",
+    "summary": "Google の新しい音声 AI「Gemini 4 Live」とライブ翻訳モデル「Gemini 4 Live Translate」を、Antigravity と Google AI Studio で実際に試す動画。",
+    "points": [
+      "Antigravity の音声モードで、声で ToDo リストを作る・直してもらう",
+      "AI Studio で英語・中国語へのライブ翻訳を実演",
+      "2000を超える声、映像を見て必要なときだけ話す機能、Search Live への展開"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "P53VIP11ilw": {
+    "topic": "other",
+    "summary": "スマートアンプ LAVA STUDIO の大型アップデートの新機能を紹介する動画。",
+    "points": [
+      "Copilot・ActiveTabs・LiveBand・LiveLoop などの新機能"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-12-03"
+  },
+  "YfoPDOZ6kQ8": {
+    "topic": "feature",
+    "summary": "初心者向けに Instagram の使い方と基礎を解説し、Meta の AI「Muse」の活用も紹介する動画。",
+    "points": [
+      "Instagram の基本の使い方",
+      "Instagram 運用に Muse を活用する"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "WI-r7st2orU": {
+    "topic": "feature",
+    "summary": "Meta の AI エージェント「Muse」の完全入門。ChatGPT などとの違い、料金とトークン、始め方、画面の見方、最初にやる設定、頼み方までまとめる。",
+    "points": [
+      "無料で作業までやり、画面を閉じても動き続ける。Instagram・Facebook・Threads と直結",
+      "メインチャット・サイドチャット、日時指定タスク、承認、SOUL とメモリー、コネクタの見方",
+      "最初の設定：AI の学習をオフ、アクセス許可は常に確認、コネクタは使うものだけ"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "KvXtW17O21k": {
+    "topic": "feature",
+    "summary": "Google Antigravity 2.0 と Gemini 4 の組み合わせのしくみを、図解で解説する動画。Gemini 4 の元素名モデル（Argon / Carbon / Hydrogen / Neon）の役割分担やハーネス設計を扱う。",
+    "points": [
+      "Gemini 4 Neon で動画をそのまま読み込める理由",
+      "公式 UI の4大機能：/grill-me、Implementation Plan 承認、Artifact、内蔵ブラウザ検証",
+      "Rules・Skills・Hooks などの拡張、Swarm 並列、Deny＞Ask＞Allow の安全設計"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "V2vqxkWjkVw": {
+    "topic": "feature",
+    "summary": "Google NotebookLM の大型アップデートで登場した新機能10個を紹介する動画。",
+    "points": [
+      "資料からインタラクティブなウェブサイトや約60秒の教育動画を作る",
+      "図解つきのフラッシュカード、リアルタイム音声チューター",
+      "Google Docs でのノートブック活用、Google AI Plus の学生向け特典"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "MthyRPxVew0": {
+    "topic": "feature",
+    "summary": "Google Workspace の「スキル」を検証し、日本語で使えるか、ゼロからの作り方、チームでの共同作成のやり方と注意点を解説する動画。",
+    "points": [
+      "ゼロからスキルを作る実演",
+      "複数人でスキルを共同作成する",
+      "使うときの注意点"
+    ],
+    "cats": [
+      "gemini"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "_fU62M9__GM": {
+    "topic": "feature",
+    "summary": "DomoAI の創作アシスタント「InkoAI Agent」で、チャットで話しかけるだけでクリスマスのアニメを作る様子を見せる動画（PR）。",
+    "points": [
+      "スキル「アニメ動画」で、キャラシートからキャラを作り、同じ会話で描き直しを頼む",
+      "作る前の確認カードでクレジット・モデル・画質を確かめる",
+      "Seedance 2.5 でアニメにし、最後のコマを切り出して続きのカットをつなぐ"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "JZ3GIh_y_dQ": {
+    "topic": "other",
+    "summary": "Meta の Muse 専用デバイス「Muse Charm」を日本から買う方法と、買うべきかを検討する動画。",
+    "points": [
+      "発売日・価格・スペック",
+      "米国の転送サービスで買う方法と費用の目安"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-12-03"
+  },
+  "apI78HcXOqs": {
+    "topic": "other",
+    "summary": "Google Search Console の生成 AI 検索レポートにクリック数と CTR が追加されたことを解説する動画。",
+    "points": [
+      "AI Overview と AI モードからのクリック数が URL ごとに見られる"
+    ],
+    "cats": [],
+    "summarizedAt": "2026-12-03"
+  },
+  "QHOd3UQ-rSI": {
+    "topic": "feature",
+    "summary": "Meta のパーソナル AI エージェント「Muse」の使い方を解説する動画。Muse のほうから届くもの4つと、任せる使い方、始め方と最初の設定を紹介する。",
+    "points": [
+      "リマインド・やりかけ作業のお知らせ・レポート・フィードが Muse から届く",
+      "許可を出せば日報の文面やメール送信まで任せられる。サイドチャットで最新情報を取ってこさせる",
+      "最初の設定2つ：AI の学習に使わせない、操作の確認を「常に確認」にする"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "6V_V6CUW4L0": {
+    "topic": "feature",
+    "summary": "ChatGPT の AI 秘書「dot」を Plus で実際に使い、どこにあるか・始め方・頼み方のコツを画面で1ステップずつ見せる動画。",
+    "points": [
+      "予定の見守り、お知らせの下書き、ウェブでの調べものを頼んだ結果",
+      "頼むときは「何を見張るか・何があったら知らせるか・どこで止まって聞くか」を入れる",
+      "メッセージやメールは「下書きまで」と頼み、自分で見てから送る"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "8RvbizRtNo4": {
+    "topic": "feature",
+    "summary": "Meta Muse で書いた記事を note に入稿するときの入力ミスを検証し、VS Code を原稿の置き場にして Markdown でまとめて貼り付ける方法を解説する動画。",
+    "points": [
+      "note に直接入力すると文字抜けや書式の手間が起きる",
+      "VS Code に Markdown で原稿を置き、まとめて貼り付ける",
+      "約1時間半の作業を5分に短縮"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "96ZmPqAD0Ik": {
+    "topic": "feature",
+    "summary": "Google の NotebookLM（Gemini Notebook）に登場した新機能を紹介する動画。",
+    "points": [
+      "資料をもとにしたインタラクティブなウェブサイト",
+      "プレゼンテーションや教育動画、図解入りフラッシュカードの生成",
+      "音声レコーダー、AI チューターとの会話"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "zUOyanPdkdo": {
+    "topic": "feature",
+    "summary": "Meta の Muse をスマホで使い、Google ドライブ・Gmail・カレンダーと連携して営業や事務作業を自動化する5つの使い方を実演する動画。",
+    "points": [
+      "ドライブの資料から営業リストをスプレッドシートに出力し、1社ごとのメールを Gmail に下書き",
+      "名刺を撮影してスプレッドシートに追加、商談後のお礼メールを承認して送信",
+      "「スペース機能」で自分専用の営業アプリを作る（毎朝8時に自動更新）"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "8LTRpGtDst4": {
+    "topic": "feature",
+    "summary": "Plus で使えるようになった ChatGPT の AI 秘書「dots」の使い方を、頼み方・様子の見方・直し方・止め方とあわせて20個まとめる動画。",
+    "points": [
+      "頼むときは「いつ」と「何を」を書く",
+      "右上のボタンで今の様子を見る、タスクを開いて繰り返しを変える",
+      "毎朝届く・見張る・前の日に1回だけ・今すぐ調べる、の4種類×5個の使い方"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "D39jkHZ9DDU": {
+    "topic": "other",
+    "summary": "Grok Bot を作ったチームが発表した8つの新しいルールを解説する動画。",
+    "points": [
+      "説明文に具体的な内容の記載なし"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "1eDDNj5c9sI": {
+    "topic": "feature",
+    "summary": "50代からの AI 活用として、AI からプロ並みの答えを引き出すコピペで使えるフレーズ11個を紹介する動画。",
+    "points": [
+      "コピペで使える質問のフレーズ11選"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "hdwP2yTBMtk": {
+    "topic": "other",
+    "summary": "AI を使うほど考えなくなってしまう人の特徴4つを、研究を参考に話す動画。",
+    "points": [
+      "AI 活用で思考停止になる人の特徴4選"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "N7QYB3S4-ZI": {
+    "topic": "feature",
+    "summary": "ChatGPT と Codex の違いと、初心者が知っておきたい設定と使い方を解説する動画。",
+    "points": [
+      "ChatGPT と Codex の違い",
+      "初心者向けの設定と使い方"
+    ],
+    "summarizedAt": "2026-12-03"
+  },
+  "jh2ufO9Xm9k": {
+    "topic": "feature",
+    "summary": "Grok Imagine の使い方とプロンプトのコツを、同じ子猫の動画を3本作って比べながら見せる動画。",
+    "points": [
+      "設定は動画・480p・10秒・9:16",
+      "プロンプトに動きや場面を1つずつ足すと動画がどう変わるか",
+      "画像から動画を作る方法と気をつけること"
+    ],
+    "summarizedAt": "2026-12-03"
   }
 };
