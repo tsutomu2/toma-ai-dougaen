@@ -5360,5 +5360,288 @@ window.SUMMARIES = {
       "画像から動画を作る方法と気をつけること"
     ],
     "summarizedAt": "2026-12-03"
+  },
+  "SgTBju2XuFk": {
+    "topic": "feature",
+    "summary": "Gemini 4 を仕事で使うための Google の「Antigravity」を紹介する動画。入れたら最初にやる6つの設定と毎日使える機能、Claude Code や Codex にはない「音まで聞ける」強みを解説している。",
+    "points": [
+      "アプリ版と、プラン・モデルの選び方",
+      "入れたら最初にやる6つの設定と、毎日使える機能",
+      "ルールファイルの置き場所と使いこなしのコツ"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "pg6fQ5EVjjQ": {
+    "topic": "feature",
+    "summary": "Meta の AI エージェント「Muse」の活用術5つを、実際の画面でランキング形式で紹介する動画。商品比較・スライド作成・目標機能・日程調整・ポートフォリオサイト作りを実演している。",
+    "points": [
+      "買う前の商品比較、イラスト入りのスライド作成",
+      "副業の計画を週ごとに立てる「目標」機能、移動時間まで考えた日程調整",
+      "頼むときは「ゴール・条件・止まる場所」の3つを書く。商品の機能を間違えることがあるので注意"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "m20zBvBfE6k": {
+    "topic": "other",
+    "summary": "Gemini 4 Neon・Claude Opus 5.5・Codex（GPT-6.2 Sol）の3つでエヴァンゲリオンの MAGI システムを作り、同じ議題への答えを並べて見せる企画動画。",
+    "points": [
+      "3つの AI に同じ議題を送り、答えをそのまま表示"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "YOLeasQUFXw": {
+    "topic": "feature",
+    "summary": "Apple Watch 版 Claude（Claude for Apple Watch）の設定方法と基本の使い方を紹介し、iPhone なしでのブレストやメールの続きを Watch で聞く実務テストでレビューする動画。",
+    "points": [
+      "無料プランから使える（watchOS 26 以降・最新版の iPhone アプリが必要）",
+      "開き方・会話・過去の会話と設定",
+      "手首だけで相談するテスト、メールの続きを Watch で聞くテスト、ドライブと Gmail への保存"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "FnFy9pLBEXs": {
+    "topic": "feature",
+    "summary": "GPT-6.2 で使える量が減った ChatGPT と、Claude・Gemini に同じ仕事をさせて速さと出来を比べる動画。ドル払いの手数料や、毎月の AI 料金を見直す手順も紹介している。",
+    "points": [
+      "ChatGPT・Claude・Gemini に同じ仕事をさせて比較",
+      "ドル払いでカード会社が上乗せする手数料（4.5%）に注意",
+      "ムダな課金を削る5分の手順"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "ZgF5DjIhPqg": {
+    "topic": "feature",
+    "summary": "AI 初心者向けに、AI ガチ勢が当たり前にやっている基本テクニック5つをまとめて解説する動画。",
+    "points": [
+      "AI エージェントから始める、音声入力を使う",
+      "コンテキスト（背景情報）を渡す、コンピュータユースを使う",
+      "AI への指示の作り方と、認識のズレを防ぐコツ"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "3UtP7Fsr6lE": {
+    "topic": "feature",
+    "summary": "AI 初心者が Microsoft 365 Copilot（オフィスエージェント）で Excel・パワポ・Word の仕事を自動化するまでの手順を紹介する動画。",
+    "points": [
+      "Copilot の基本の使い方",
+      "Excel・パワポ・Word での活用"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "0ohiKeSbL5o": {
+    "topic": "feature",
+    "summary": "Meta の AI 秘書アプリ「Muse」の12月最新版の機能7つを、実際の画面（Mac mini・無料プラン）で紹介する動画。",
+    "points": [
+      "Muse メール・スペース・定期実行・Muse のパソコン",
+      "買い物の代行（支払いの手前で止める）・コネクタ・Chrome 拡張",
+      "無料プランで足りるか、日本にまだ来ていない機能3つ"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "3fTWr__SHNk": {
+    "topic": "feature",
+    "summary": "Claude の AI 秘書「Claude Duet」の、今すぐ使うべき機能を紹介する動画。",
+    "points": [
+      "Claude Duet のおすすめ機能"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "kyox_KAvDsE": {
+    "topic": "feature",
+    "summary": "Apple Watch に対応した Claude を公開当日に実機で試し、できること・設定・使いどころをレビューする動画。",
+    "points": [
+      "インストールと画面の構成、話しかけた内容は iPhone の Claude アプリに文字で残る",
+      "設定（モデル・音声・言語・速度・データ）",
+      "コンプリケーションやジェスチャーですぐ呼び出せる"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "csAjTxUJEFk": {
+    "topic": "feature",
+    "summary": "Notion の基本操作から Notion AI エージェントの使い方まで、初心者向けに1時間で解説する動画。Claude や ChatGPT、Muse から Notion を使う方法にも触れている。",
+    "points": [
+      "ページ・ブロック・データベースの基本操作",
+      "Notion AI エージェントに仕事を頼む（データベース作成・中の情報から回答・カスタムエージェント・AI ミーティングノート）",
+      "Claude や ChatGPT から Notion を使う、Muse とつなぐ"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "usjd7rpeJHw": {
+    "topic": "feature",
+    "summary": "無料アプリ Orca で Claude Code・Codex・Gemini など複数のエージェントを動かし、Premiere の動画編集を AI に任せる方法を実演する動画。",
+    "points": [
+      "Bot ごとに担当タスクや使うモデルを決める",
+      "フィラーや言い直しのカットを AI にさせる",
+      "編集ルールやデザインを AI に教え、学習させて改善する"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "WraXMvydrNg": {
+    "topic": "feature",
+    "summary": "Claude Code や Codex を何本も並べて動かせる無料アプリ「Orca」と、Slack や GitHub の合図で自分から動く「Orca Bots」を解説する動画（実際には試しておらず、公式情報をもとに解説）。",
+    "points": [
+      "Mac・Windows・Linux 用の無料オープンソースアプリ",
+      "仕事ごとに git worktree を分けるので、複数の AI が同じファイルでぶつからない",
+      "すでに払っている Claude Code や Codex の契約のまま使える"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "CnfWqmGiZtI": {
+    "topic": "feature",
+    "summary": "Meta の新しい AI「Muse」の特徴と使い方、Instagram での活かし方を、SNS の専門家と話す動画。",
+    "points": [
+      "Muse の正直レビュー",
+      "Instagram での使い方"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "FK-Jm0itXEc": {
+    "topic": "feature",
+    "summary": "YouTube の新機能「Ask Studio」を、VTuber 講師とアナリストが使い方を考えながら紹介する配信。",
+    "points": [
+      "YouTube Studio の AI 機能「Ask Studio」の使い方"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "DSMCEkVArog": {
+    "topic": "feature",
+    "summary": "Claude Duet のチャットから Claude Code の新しいセッションを起動できるようになったアップデートを、実演つきで解説する動画。",
+    "points": [
+      "「Claude Codeを起動したい」と話しかけると、クラウドか自分の PC かを選ぶ起動カードが出る",
+      "手元の PC で動かす設定は、カードのスクショを Claude Code に貼るだけ",
+      "Duet を秘書にしてセッションを見張らせる使い方"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "3oDui7ihAf8": {
+    "topic": "feature",
+    "summary": "Topview の新しい動画生成モデル「Topview T1」と Seedance 2.5 を同じプロンプトで比べる動画（PR）。",
+    "points": [
+      "モデル名を伏せたブラインド A/B テストで比較",
+      "1080p で1秒0.22ドル（約35円）から。公式の Seedance 2.5 より約62%安いと紹介",
+      "用途別のおすすめとコスパ比較"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "7n_9MKuq3-I": {
+    "topic": "feature",
+    "summary": "Gemini の新機能「スキル」の作り方・使い方を解説する動画。よく使うプロンプト・発動条件・出力ルールを保存し、チャットで「@スキル名」と打つだけで呼び出せる。",
+    "points": [
+      "「カスタマイズ」＞「スキル」＞「作成」＞「Geminiで作成」で作る",
+      "AI に伝えるのは「行いたいこと・起動のタイミング・出力形式」の3つ",
+      "リサーチ結果をスプレッドシートに自動で書き込む比較表づくりを実演"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "NhkN_zSVGcQ": {
+    "topic": "feature",
+    "summary": "映像監督・映像クリエイター・YouTuber の3人が、それぞれの AI の使い方を紹介し合う動画。",
+    "points": [
+      "Claude から Artlist を使う、バレ消し",
+      "絵コンテアプリと V コン",
+      "Claude と Codex で編集、Grok で情報集め"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "If4hNUIJz3I": {
+    "topic": "feature",
+    "summary": "Claude Duet と Muse に同じ7つの仕事を頼んで比べ、Duet の使い方・料金・始め方と、Claude Code のリモート機能との違いを iPhone で解説する動画。",
+    "points": [
+      "返信の下書き・今週やること・資料づくり・毎朝のまとめは無料の Muse でもほぼ同じようにできた",
+      "パソコンの Claude Code に仕事を渡せたのは Duet だけ",
+      "Duet は有料プラン（Pro・Max・Ultra）の人が順番待ちで使えるお試し段階。最初に Gmail とカレンダーをつなぐ"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "7jUbsXaenXU": {
+    "topic": "feature",
+    "summary": "日本でも無料で使えるようになった Gemini の「Tasks」で何ができるかを、9つの実演で解説する動画。",
+    "points": [
+      "調べものをファイルにまとめる、カレンダーに予定を入れる・削除する",
+      "表を整えて新しいシートを作る、会議メモを分類する",
+      "決まった時刻にタスクを動かす、デスクトップ版で手元のフォルダを扱う"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "wsIFdqQSL1M": {
+    "topic": "feature",
+    "summary": "ChatGPT Dots の「Dot」を AI チームのリーダーにして、動画制作から note 記事への引き継ぎまで進める使い方を解説する動画。",
+    "points": [
+      "Dot に頼んで約12分の解説動画と概要欄・サムネイルを作る",
+      "名前で担当の AI を指定して、記事作りを引き継ぐ",
+      "複数の AI の進捗を Dot に集めて、次の方針を決める"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "xAHhsfS-SKY": {
+    "topic": "feature",
+    "summary": "実写系に強い動画生成 AI「Kling 4.0」を AIReel で使い、Seedance 2.5 と比べて使い分けを解説する動画（PR）。",
+    "points": [
+      "キャラクターシートを使った動画作成のコツ",
+      "Vlog 風動画（日本語の精度）・恐竜ジャンプ（水の物理）・ピザの調理工程で比較",
+      "Kling 4.0 と Seedance 2.5 の使い分け"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "NM00K4oF97U": {
+    "topic": "feature",
+    "summary": "Gemini 4（Hydrogen・Neon・Carbon）で AI 社員を作り、商談の下調べから販促画像・ショート動画・売上グラフの読み取りまで任せる使い方7つを実画面で紹介する動画。",
+    "points": [
+      "3つのモデルは役割で選ぶ。Neon は公式の成績表で19項目中16項目で1位",
+      "AI 社員の部品は、モデル・手順書（スキル）・Gmail やドライブとの連携・決まった時間の実行",
+      "商談メモの分析、提案書の下書き、ショート動画づくり、動画編集の下ごしらえなど"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "pMtCBBN18cM": {
+    "topic": "feature",
+    "summary": "Claude Opus 5.5 に Blender を操作させ、音付きの3Dショートアニメを自動で作る方法を紹介する動画。",
+    "points": [
+      "Claude（Claude Code）と Blender を連携させる",
+      "AI が Blender を操作して3Dアニメを作る"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "Fd6-5YBDJGE": {
+    "topic": "feature",
+    "summary": "アメリカで暮らす家族が、AI を日常生活でどう使っているかを紹介する動画。",
+    "points": [
+      "英語の学校連絡を日本語で要約し、やることを教えてもらう",
+      "声だけで買い物リストを更新、レシピの分量や単位をそろえる",
+      "ChatGPT に言葉で頼んで3Dプリンター用のモデルを作る"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "cTQyyiNqHHI": {
+    "topic": "feature",
+    "summary": "AI 動画ツール「Flova」で、キャラクターも映像もすべて作って恋愛リアリティーショーのアニメを作る方法を紹介する動画（PR）。",
+    "points": [
+      "キャラクターと映像を Flova で制作"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "DeFJWBEj2RQ": {
+    "topic": "other",
+    "summary": "個人制作の AI アニメ作品。GPT Image 2.5・H3 Max Turbo・ElevenLabs・Suno・Claude Code などを使って作られている。",
+    "points": [
+      "AI フィルムコンテストの応募作品"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "kSYKH7qJGC4": {
+    "topic": "feature",
+    "summary": "AI アニメ『銀河鉄道とソラの旅』第1話の冒頭 OP を修正する制作過程を記録した動画。",
+    "points": [
+      "説明文に具体的なツールや手順の記載なし"
+    ],
+    "summarizedAt": "2026-12-05"
+  },
+  "Zj-3DhD1QKY": {
+    "topic": "feature",
+    "summary": "AI アニメ『銀河鉄道とソラの旅』第1話冒頭の制作過程を記録した動画。",
+    "points": [
+      "説明文に具体的なツールや手順の記載なし"
+    ],
+    "summarizedAt": "2026-12-05"
   }
 };

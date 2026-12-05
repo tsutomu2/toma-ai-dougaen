@@ -1,16 +1,16 @@
 // とーまくんのひとこと（タブごと）。Claude が要約のときに更新する。
 window.TOMA = {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "comments": {
-    "all": "ふぁ〜、今日は ChatGPT の dots が Plus で使えるようになった話でもちきりだよ。dots・Claude Duet・Muse の AI 秘書3つに同じ仕事をさせてくらべた動画もあったね。",
-    "new": "Google の音声 AI「Gemini 4 Live」とライブ翻訳が出たんだって。DomoAI の InkoAI Agent や、Seedance の1/7くらいのお値段の MAGI-2 の動画もあったよ。ふぁ〜。",
-    "claude": "Claude に Blender を動かしてもらって、1行のお願いから3Dアニメを作る動画が出たよ。AI が自分でプレビューを見て直すんだって。dots・Muse とくらべた AI 秘書の対決もあったね〜。",
-    "seedance": "今日は Seedance の新しい動画はなかったよ。そのかわり、DomoAI の InkoAI Agent で Seedance 2.5 を使って、最後のコマから続きをつなぐ作り方が出てたよ、ふぁ〜。",
-    "chatgpt": "ChatGPT の dots が月20ドルの Plus でも使えるようになったよ。頼むときは「何を見張るか・いつ知らせるか・どこで止まるか」を書くといいんだって。使い方20個の動画もあるよ〜。",
-    "grok": "Grok Imagine で、同じ子猫の動画をプロンプトを足しながら3本くらべる動画があったよ。ことばを足すと動きが変わるんだね。こたつの子猫、ぼくもねむくなるなぁ。",
-    "muse": "Muse に最初の1週間で覚えさせる10個を、iPhone で見せてくれる動画が出たよ。スマホで名刺を撮って管理したり、営業アプリを作ったりする使い方もあるんだって〜。",
-    "charanime": "DomoAI の InkoAI Agent で、話しかけるだけでクリスマスのアニメを作る動画が出たよ。Claude と Blender で3Dアニメを作る方法もね。下のまとめにも足しておいたよ、ふぁ〜。",
+    "all": "ふぁ〜、今日は Claude が Apple Watch で使えるようになった話と、Claude Duet から Claude Code を起動できるようになった話が多かったよ。Muse の新しい機能の紹介もいっぱいだね。",
+    "new": "Gemini の新機能「スキル」で、@ を打つだけでいつものお願いを呼び出せるんだって。YouTube の Ask Studio や、Topview T1 っていう新しい動画モデルも出てたよ。ふぁ〜。",
+    "claude": "Apple Watch で Claude と話せるようになったよ。iPhone を出さずに手首で相談できるんだって。Duet から Claude Code を起動できるようにもなったね〜。",
+    "seedance": "Topview T1 と Seedance 2.5 を名前をかくして比べる動画や、Kling 4.0 と使い分けを比べる動画が出たよ。下のまとめにも足しておいたよ、ふぁ〜。",
+    "chatgpt": "ChatGPT の Dots の Dot をリーダーにして、動画づくりから記事づくりまで AI どうしで引き継ぐ使い方が出てたよ。Orca で Codex を何本も並べる動画もあったね〜。",
+    "grok": "今日は Grok の新しい動画は少なかったよ。クリエイターさんが Grok で情報集めしてる話があったくらいかな。ぼくはのんびり待ってるね、ふぁ〜。",
+    "muse": "Muse の12月の最新版の機能7つや、副業で使える活用術5つの動画が出たよ。頼むときは「ゴール・条件・止まる場所」を書くといいんだって〜。",
+    "charanime": "Flova で恋愛リアリティーショー風のアニメを作る動画や、Claude と Blender で3Dショートアニメを作る動画が出たよ。ぼくもいつかドラマに出たいなぁ、ふぁ〜。",
     "glossary": "動画に出てくるAIの言葉を、ぼくなりにやさしく説明してみたよ。「この言葉が出てくる動画」から、その動画にもとべるよ。",
-    "gemini": "Gemini 4 Live を Antigravity の音声モードで使って、声で ToDo を作る動画が出たよ。NotebookLM の新機能10個や、Workspace のスキルをチームで作る方法もあるね。ふぁ〜。"
+    "gemini": "Gemini 4 と Antigravity の最初にやる設定6つや、Gemini の Tasks を9つ実演する動画が出たよ。Tasks は日本でも無料で使えるんだって。ふぁ〜。"
   }
 };
