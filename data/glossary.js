@@ -1,7 +1,7 @@
 // AI用語集。「用語集」タブに表示する。Claude が更新する。
 // cat: カテゴリ / kana: 読み / toma: とーまくんのひとこと（短く） / body: 説明 / match: 動画のタイトル・要約から探すときの言葉
 window.GLOSSARY = {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-10",
   "cats": ["きほん", "使い方のコツ", "エージェント・開発", "画像・動画づくり", "料金・設定", "サービス名"],
   "terms": [
     { "term": "生成AI", "kana": "せいせいエーアイ", "cat": "きほん",
@@ -159,6 +159,10 @@ window.GLOSSARY = {
     { "term": "MAGI-2", "kana": "マギ ツー", "cat": "サービス名",
       "toma": "音つきの動画を安く作れる、新しい動画AIだよ。",
       "body": "Sand AI の動画生成AIモデル。Higgsfield で使える。Seedance 2.5 よりかなり少ないクレジットで作れると紹介されている。",
-      "match": ["MAGI-2"] }
+      "match": ["MAGI-2"] },
+    { "term": "Nano Banana", "kana": "ナノバナナ", "cat": "サービス名",
+      "toma": "絵を作ったり、一部分だけ直したりできる Google の画像AIだよ。",
+      "body": "Google の画像生成AIモデル。Gemini などで使える。2026年12月に出た Nano Banana 3 は、画像の一部分だけを直したり、1枚の画像を背景・もの・文字のレイヤー（層）に分けたりできると紹介されている。",
+      "match": ["Nano Banana", "ナノバナナ"] }
   ]
 };
