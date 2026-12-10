@@ -163,6 +163,10 @@ window.GLOSSARY = {
     { "term": "Nano Banana", "kana": "ナノバナナ", "cat": "サービス名",
       "toma": "絵を作ったり、一部分だけ直したりできる Google の画像AIだよ。",
       "body": "Google の画像生成AIモデル。Gemini などで使える。2026年12月に出た Nano Banana 3 は、画像の一部分だけを直したり、1枚の画像を背景・もの・文字のレイヤー（層）に分けたりできると紹介されている。",
-      "match": ["Nano Banana", "ナノバナナ"] }
+      "match": ["Nano Banana", "ナノバナナ"] },
+    { "term": "dots（ChatGPT）", "kana": "ドッツ", "cat": "サービス名",
+      "toma": "たのんでおくと、決めた時間に見てきて知らせてくれる ChatGPT の AI 秘書だよ。",
+      "body": "ChatGPT のAI秘書の機能。1つ1つを「dot」と呼ぶ。Gmail などのアプリをつないで仕事を頼んでおくと、決めた時間に確かめて知らせてくれる。2026年12月に Plus プランでも使えるようになった。メールで仕事を頼める「Dotmail」（Pro・Business プランのみ）も紹介されている。",
+      "match": ["dots", "Dots", "Dotmail"] }
   ]
 };
