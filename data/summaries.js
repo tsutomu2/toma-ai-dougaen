@@ -7550,5 +7550,244 @@ window.SUMMARIES = {
       "プロンプトは最大2,000文字。文は2〜4つで足りる"
     ],
     "summarizedAt": "2026-12-15"
+  },
+  "d2MPSQKLW4Q": {
+    "topic": "other",
+    "summary": "iOS 27.3 の新機能（Safari の適応型ダークモード、Siri AI、スタンバイ、ヘルスケア、iPhone Duo の新機能など）を紹介する動画。iPhone のアップデート紹介が中心で、AIツールの動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "JDLDc4gVC80": {
+    "topic": "other",
+    "summary": "iOS 27.3 アップデートのヘルスケア刷新や iPhone Duo 向け改良、Siri AI などを実機で紹介する動画。iPhone のアップデート紹介が中心で、AIツールの動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "Ul-U9UNQOuY": {
+    "topic": "other",
+    "summary": "iOS 27.3 のヘルスケアアプリ、Siri AI、Safari の適応型ダークモード、iPhone Duo の新機能を設定方法と一緒に紹介する動画。iPhone のアップデート紹介が中心で、AIツールの動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "MPzWAc2njJs": {
+    "topic": "other",
+    "summary": "iOS 27.3 の新機能（Safari のダークモード、スタンバイ、天気、カレンダー、Siri AI、ヘルスケアなど）を画面で紹介する動画。iPhone のアップデート紹介が中心で、AIツールの動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "SDRR3wUQuFk": {
+    "topic": "other",
+    "summary": "iOS 27.3 正式版の新機能13個（Siri AI、ヘルス年齢、適応型ダークモード、iPhone Duo の顔認証など）を実機で検証する動画。iPhone のアップデート紹介が中心で、AIツールの動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "Uka_k33OlmA": {
+    "topic": "other",
+    "summary": "Mac mini M6 のメモリを何GBにするか、使い方別に選び方を説明する購入ガイド動画。AIツールの機能紹介ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "QIYxv40Fumc": {
+    "topic": "feature",
+    "summary": "ChatGPT の新モデル「GPT-6.3 Astra」で、実際の仕事に使える自動化を3つ紹介する動画。PC作業をこのモデルに任せる使い方を見せている。",
+    "points": [
+      "GPT-6.3 Astra で仕事の自動化 TOP3 を紹介",
+      "PC作業系のタスクをまとめて任せる使い方",
+      "複雑なタスクでも速く終わると紹介"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "IqxUXCm0Mb8": {
+    "topic": "feature",
+    "summary": "Gemini 4 で強くなった Google のローカルエージェント「Antigravity」を、対談形式で紹介する動画。パソコンをエージェントの「作業場」にすると何が変わるかを解説している。",
+    "points": [
+      "AIの使い方の3段階と、エージェントに向くタスク",
+      "エージェントをパソコン上で動かす（Antigravity）",
+      "ローカルエージェントならではの使いどころ"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "EsWI3w_fPIE": {
+    "topic": "feature",
+    "summary": "ChatGPT の新モデル「GPT-6.3 Astra」を実際に使い、短編動画・解説サイト・資料を作って進化を見せる動画。他のAIとのスコアや費用の比較、持続モードや思考量の選び方も解説している。",
+    "points": [
+      "サイトのデザインや3D表現、動画生成の出来を 6.2 と比べる",
+      "長い作業を任せる「持続モード」の使い方",
+      "ChatGPT で Astra と「思考量」を選ぶ方法"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "Hw-r6TkfZ0g": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」で、声で指示してPC作業を任せる様子を実演する動画。画像のトリミング、Gmail の返信、カレンダー登録などを試している。",
+    "points": [
+      "声で指示して13枚の画像をまとめてトリミング",
+      "Gmail の返信を下書きし、声で直して送信",
+      "Fastモードで旅行の予定をカレンダーに登録、プラン別の利用時間の目安も紹介"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "tV4o_U_132I": {
+    "topic": "feature",
+    "summary": "ChatGPT の Mac アプリに来た新機能「Skydive」を公開当日に試す動画。公式ページの要点（Mac 版のみ、安全面、速さ、使える人、プライバシー）とはじめ方もまとめている。",
+    "points": [
+      "声だけでカレンダーの予定入れ・メールの下書きを任せる",
+      "ブラウザで新幹線の時刻を調べる実演",
+      "使えるのは Mac 版のみ。Pro 100 は週5時間などの目安"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "TFXvJom26Q4": {
+    "topic": "feature",
+    "summary": "Google の画像生成AI「Nano Banana 3」を Gemini と Flow で使い、画像生成から編集まで30の活用例を紹介する動画。ChatGPT の画像生成との比較もしている。",
+    "points": [
+      "1枚の画像をレイヤーに分け、一部だけ直す",
+      "キャラクター素材・360度パノラマ・色やフォントの指定",
+      "Flow で画像から動画を作る、自分専用のツールを作る"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "VQagOZGrNRw": {
+    "topic": "feature",
+    "summary": "ChatGPT で使えるようになった「CapCut プラグイン」の使い方を解説する動画。会話だけで動画を生成・編集し、CapCut のテンプレートや素材を使って動画広告を作れる。",
+    "points": [
+      "ChatGPT のチャットで動画を生成し、そのまま編集",
+      "CapCut のテンプレート・素材を会話から使う",
+      "ChatGPT デスクトップアプリのプラグインディレクトリから入れる"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "e1yCgIWA4ZM": {
+    "topic": "feature",
+    "summary": "OpenAI の「GPT-6.3 Astra」「Skydive」「Chat と Work の統合」をまとめて解説する動画。音声・動画理解の検証や持続モード、利用上限に当たらないための使い分けも紹介している。",
+    "points": [
+      "GPT-6.3 Astra の音声・動画理解（1コマだけの変化を検証）",
+      "長い作業を任せる「持続モード」",
+      "Skydive で画面を見ながらPCを操作"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "7DS_5zd2Q8c": {
+    "topic": "feature",
+    "summary": "Claude の新しいAI秘書機能「Claude Duet」で何ができるかを実際の使い方で見せる動画。Claude Code で自分で組んだAIとの組み合わせ方も解説している。",
+    "points": [
+      "打ち合わせの前日に Claude から準備を提案してくれる",
+      "最初はメールと予定表をつなぐ",
+      "入口は Duet、中身は Claude Code で組んだAIに任せる"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "2oC87I0nZbI": {
+    "topic": "feature",
+    "summary": "Hyper3D Rodin の新機能「AI Rigging」で、参考画像から3Dキャラクターを作り、骨格を自動で入れて動かす流れを紹介する動画。Blender への書き出しまで見せている。",
+    "points": [
+      "参考画像から3Dキャラクターを生成し、AIで自動リギング",
+      "人型・動物・オリジナルキャラに対応、耳や尻尾のボーンを言葉で追加",
+      "Mixamo 互換の骨格でアニメーションを当て、Blender に書き出す"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "ZxtRuEFmmyY": {
+    "topic": "feature",
+    "summary": "話しかけるだけで ChatGPT が Mac を操作する新機能「Skydive」のしくみ・速さの理由・発表の実演をまとめた動画。日本で使える人・料金・注意点も整理している。",
+    "points": [
+      "声で頼むと ChatGPT が Mac を操作する",
+      "発表で見せた6つの実演と、仕事・暮らしでの使い道",
+      "使える人・料金・Windows 版の時期などの注意点"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "uOxZsM-HPcY": {
+    "topic": "feature",
+    "summary": "ChatGPT の新しいパソコン操作機能「Skydive」の機能・安全対策・利用条件と活用例を3章で解説する動画。声やテキストで指示すると、AIがリアルタイムでPCを操作する。",
+    "points": [
+      "話しかける・テキストで指示するだけでPCを操作",
+      "人とAIが同じ画面を見ながら共同作業できる",
+      "組み込まれた安全対策と、使えるユーザー・活用事例"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "O4avjCIPMC4": {
+    "topic": "feature",
+    "summary": "Google の文字起こしAI「Gemini Transcribe 1」を Google AI Studio（無料アカウント）で試す入門動画。会議の録音を話し手ごとに分けるなど、5つの使い方を見せている。",
+    "points": [
+      "2人の会議の録音を話し手ごとに分ける",
+      "言い直しや「えっと」を整え、会社や商品の名前を登録して聞き違いを減らす",
+      "文字にした会議を Gemini で要点にまとめる"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "jxqf8hSpAKY": {
+    "topic": "feature",
+    "summary": "Kling AI の新モデル「Kling 4.5 Preview」を紹介する動画。キャラクターの演技、ストーリーの組み立て、速い動きとカメラワークが良くなり、アニメや3Dアニメと相性がよいと紹介している。",
+    "points": [
+      "キャラクターの演技・カメラワークが向上",
+      "適当なプロンプトでもカット割りまで考えてくれる",
+      "アニメ・3Dアニメ・実写の作例"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "tWoOPPDfeKQ": {
+    "topic": "feature",
+    "summary": "Google Antigravity の使い方を初期設定から解説し、プログラミングなしで「AI社員チーム」を作る方法を紹介する動画。Orchestrator での分業や並列エージェント、定期実行などを扱っている。",
+    "points": [
+      "Google Antigravity の初期設定と MCP 連携",
+      "Orchestrator で Gemini 4 Neon と Hydrogen に分業させる",
+      "/swarm の並列エージェントと定期スケジュール"
+    ],
+    "cats": [
+      "gemini"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "TJ3qG4S9fY0": {
+    "topic": "feature",
+    "summary": "ChatGPT・Codex のアプリに入った「Skydive」の使い方を、スライド作成と動画編集で実践する動画。AIの作業を見ながら、声で追加の指示やデザイン変更を頼める。",
+    "points": [
+      "音声で指示してPCを操作してもらう",
+      "作業途中でも「画像を入れて」「文字を大きく」と声で直せる",
+      "スライド資料の作成と動画編集で実演"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "gFSBw7sFDDE": {
+    "topic": "feature",
+    "summary": "Excel の売上表を Claude に渡し、事務作業を任せる使い方を5つ紹介する動画。頼んだ文と返ってきた結果、人が確かめる所を順番に見せている。",
+    "points": [
+      "日本語で頼んで式を作る、「もし原価が上がったら」を計算",
+      "6枚のシートを1枚にまとめる",
+      "AIの数字をAIに疑わせ、次の一手を報告にする"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "kv9ghQcveEE": {
+    "topic": "feature",
+    "summary": "Claude をプロジェクトマネージャーにして、役割の違う3つの ChatGPT を並行して動かすプレゼン準備の方法を紹介する動画。",
+    "points": [
+      "Claude を司令塔にするプロンプトを作る",
+      "ChatGPT を情報収集・スライド構成・質疑応答対策に分けて並行作業",
+      "複数のAIの回答を統合する"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "133mIyQDscs": {
+    "topic": "feature",
+    "summary": "Google の画像生成AI「Nano Banana 3」を無料の Gemini で使う初心者向けの動画。パン屋のチラシをお題に、6つの編集を実際に試している。",
+    "points": [
+      "Gemini で1枚作るまでの基本",
+      "文字だけ直す・色を番号でそろえる・いらない所を消す",
+      "透明なスタンプ、同じキャラで別の場面、レイヤー分け"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "TXwaUM-1aIE": {
+    "topic": "feature",
+    "summary": "12月8日に発表されたAI新機能4つ（LINE「お願い」機能、GENELYST、Spark Research、testus）を実演素材と数字で評価する動画。",
+    "points": [
+      "LINE「お願い」機能の使い方と上限（直近300件・1日上限）",
+      "GENELYST の業務アプリ開発、Spark Research の分析AIエージェント",
+      "testus のおまかせ採点設定"
+    ],
+    "summarizedAt": "2026-12-15"
   }
 };
