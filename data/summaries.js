@@ -6944,5 +6944,611 @@ window.SUMMARIES = {
       "無料と有料プランの違いと、注意点3つ"
     ],
     "summarizedAt": "2026-12-10"
+  },
+  "oTq2Et5VV5A": {
+    "topic": "other",
+    "summary": "Meta の小型端末「Muse Charm」を3日間使ったレビュー（中国語の動画）。日本語の使い方動画ではないため対象外。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "nzrx0I3hHD0": {
+    "topic": "other",
+    "summary": "佐藤優さんが手書きノート術と時間の使い方を語るインタビュー。AIツールの使い方の動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "jIUZhCUsOvg": {
+    "topic": "other",
+    "summary": "表で発信していない人たちが AI でどう稼いでいるか（自動化の受託・コンサル・投資・事業）を語る動画。AIツールの機能や使い方の紹介ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "uD9vRN0Nz-U": {
+    "topic": "feature",
+    "summary": "Meta の AI「Muse」に実際に任せている自動化を5つ紹介する動画。仕事は Claude Code、生活は Muse と使い分けている人の使い方がわかる。",
+    "points": [
+      "気になる情報を定期的にチェックさせる",
+      "献立の管理と買い物リストの作成",
+      "メールの受信フォルダの整理",
+      "「スペース」で毎朝のニュースを集める",
+      "カレンダーから予約までを任せる"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "nRsfAfT8tqI": {
+    "topic": "feature",
+    "summary": "OpenAI の新モデル「GPT-6.3 Astra」の実力と強みを速報で解説する動画。3社の AI の使い分けや、過去の記録を活かす使い方、AI が自己改善する仕組みにも触れている。",
+    "points": [
+      "GPT-6.3 Astra とは何か、何が強いか",
+      "3社の AI の使い分け",
+      "過去の記録が効く理由と、自己改善の仕組み",
+      "初心者は何から始めるか"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "-NsqN-oT4-o": {
+    "topic": "feature",
+    "summary": "Google の画像生成AI「Nano Banana 3」を検証する動画。画像を背景・絵・文字のレイヤーに分ける機能や文字の編集を試し、ほかの AI や制作ソフトと組み合わせた20以上の活用例を見せている。",
+    "points": [
+      "Gemini で画像を作り、パーツごとに編集する",
+      "背景・絵・文字をレイヤーに分ける。背景透過の素材も作れる",
+      "1K〜8K の画質の見比べと、料金プラン・生成上限",
+      "ゲーム素材、アニメーション、360度写真、文字の翻訳と SVG 編集などの活用例"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "0mC8ZhdTXoU": {
+    "topic": "feature",
+    "summary": "Google の「Antigravity」が最近のアップデートでどう変わったかを、実際の画面で解説する動画。アプリごと作り直され、Gemini や ChatGPT のように入力欄にお願いを書くだけの画面になったと紹介している。",
+    "points": [
+      "ダウンロードと最初の設定から説明",
+      "入力欄にお願いを書くだけで使える新しい画面",
+      "具体的に何ができるか、仕事でどう使うか"
+    ],
+    "cats": [
+      "gemini",
+      "new"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "YmTUy12N70o": {
+    "topic": "feature",
+    "summary": "Meta の有料AI秘書「Muse Wonder」と ChatGPT の「dots」を、月3,000円同士で比べる動画。同じ仕事を頼んで、速さと計算の正しさを条件を変えながら確かめている。",
+    "points": [
+      "スマホ5社の料金を比べるアプリを作らせる",
+      "15件の経費精算のチェック表を作らせる",
+      "速さと計算の正しさを比較し、見落としやすい点も紹介"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "LQhm8m2UcUE": {
+    "topic": "feature",
+    "summary": "Muse などの AI 秘書を使いこなすための4つのステップを解説する動画。その場で頼む使い方から、常に裏で動かす使い方まで順番に説明している。",
+    "points": [
+      "STEP1 オンデマンド実行（その場で頼む）",
+      "STEP2 スケジュール実行（決まった時間に動かす）",
+      "STEP3 イベント駆動（何かが起きたら動かす）",
+      "STEP4 バックグラウンド常駐"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "3tyWPOI-H2o": {
+    "topic": "feature",
+    "summary": "Muse の「スペース」で作れる便利なアプリを10個紹介する動画。スペースは、Muse に頼んで自分専用のアプリを作れる機能。",
+    "points": [
+      "写真からメモを残せるアプリ、試着室",
+      "今日の行動管理、家事管理、家計簿",
+      "栄養バランス献立表、誕生日プレゼント管理",
+      "Instagram で人気のお店を集めるアプリ、週末イベントチェック"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "9dezINbAh4Y": {
+    "topic": "feature",
+    "summary": "Meta が12月15日まで無料で出している AI「Muse Ember 1.1」を、Claude と ChatGPT の安いモデルと比べる動画。動画・契約書・アプリ作りの3つの仕事で確かめている。",
+    "points": [
+      "会議の録画を渡して、食い違いを探させる",
+      "落とし穴を入れた契約書をチェックさせる",
+      "動く3Dの太陽光アプリを1回で作らせる",
+      "勘違いしやすい点と、無料で試す手順"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "yt4f7s_NQDA": {
+    "topic": "feature",
+    "summary": "Anthropic が公開した6つの大きな新機能を約20分で解説する動画。説明文には機能の名前が書かれておらず、詳しい内容は動画で確認が必要。",
+    "points": [
+      "Anthropic（Claude）の新機能6つをまとめて紹介",
+      "内容をまとめた PDF を配布"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "U1Z_RHUaY0M": {
+    "topic": "other",
+    "summary": "iOS 27.3 の新機能（Safari のダークモード、スタンバイ、ヘルスケア、iPhone Duo の顔認識ロック解除など）の使い方を紹介する動画。iPhone の機能紹介が中心で、AIツールの動画ではない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "45ngbnlTG_E": {
+    "topic": "feature",
+    "summary": "企業向けの「Gemini エージェント」に4つの仕事を任せて、実際の画面で検証する動画。以前は Antigravity でやっていた仕事が、ブラウザだけでどこまでできるかを見せている。",
+    "points": [
+      "告知スライドと告知動画を作らせる",
+      "動画から手順書を作る、動画の無音部分をカットする",
+      "画面は「Gemini Team」の無料期間中のもの。Google Workspace の契約者には数週間かけて順番に届く予定",
+      "Claude を使うには、有料プランで従量課金を有効にして管理者が設定する必要がある"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "ay44b4ZhS4c": {
+    "topic": "feature",
+    "summary": "Microsoft Copilot の新機能を4つ解説する動画。Excel・PowerPoint などの仕事でどう使うかを見せている。",
+    "points": [
+      ".rules：Excel でのルールを固定する",
+      "自動切り替え",
+      "Copilot Code",
+      "PowerPoint の「穴探し」"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "F7J2NxNO4ic": {
+    "topic": "feature",
+    "summary": "Seedance 2.5 の本家「Dreamina」のセールで、Seedance 2.5 が7日間作り放題になるプランを3,780円で試した動画。無制限になる条件（720p・7日間）と、画質ごとの生成結果を見せている。",
+    "points": [
+      "月払いのプランと単品のパスの中身、無制限の条件",
+      "30秒の動画を、無制限の720p・ドラフト480p・1080p・4K で作って比べる",
+      "かかった時間とクレジット、契約する前の注意点"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "rho7-vipB5I": {
+    "topic": "feature",
+    "summary": "Claude Code と、パーソナル AI エージェント（Grok Bot・Orca Bots・Muse・Dots）をまとめて解説する動画。どれを選べばいいかの結論を出している。",
+    "points": [
+      "AI エージェントとは何かを1本で説明",
+      "Grok Bot・Orca Bots・Muse・Dots の比較",
+      "Claude Code と組み合わせるときの選び方"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "n-MgK_sqdco": {
+    "topic": "feature",
+    "summary": "Gemini の新しい画像生成モデル「Nano Banana 3」の基本機能を実際の画面で試し、仕事で使える活用テクニックを3つ紹介する動画。部分編集・レイヤー分解・背景透過・スタイル保存が新しくできるようになった。",
+    "points": [
+      "編集画面でスタイル変更・選択・サイズ変更・消去・パーツの追加をする",
+      "過去のサムネイルからスタイルを作り、@ で呼び出す",
+      "1枚の図解を、文字を打ち替えられる Google スライドに変える",
+      "議事録を Gemini Notebook のコミックで漫画にし、アニメ動画にする"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "A4CuyuwB9EM": {
+    "topic": "feature",
+    "summary": "コメント欄に寄せられた Claude Duet の活用術を3つ、解説つきで紹介する動画。Claude Code の Projects（ベータ）と組み合わせた使い方が中心。",
+    "points": [
+      "Duet を、Claude Code の Project 同士の伝言役にする",
+      "Claude Code への指示をあえて Duet 経由で出す（相談する相手と作業する相手を分ける）",
+      "スキル作成専用のチャンネルを別に作る"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "kCmLK8H8qN4": {
+    "topic": "feature",
+    "summary": "Gemini Notebook の新しい「コミック」機能を紹介する動画。Nano Banana 3 の搭載で、資料からコマ割りのある漫画を作れるようになった。今は Pro プラン（有料）以上が対象。",
+    "points": [
+      "元の資料と自分のキャラクターを選んで作る",
+      "ビジュアルスタイル・向き・長さを設定し、自由記述で指示する",
+      "共有リンクと PDF のちがい",
+      "コマ割り・読む順番・セリフのチェック"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "eEuATYNwMGE": {
+    "topic": "feature",
+    "summary": "無料プランでも使えるようになった Gemini の「タスク」の使い方を解説する動画。調べ物から表・資料づくりまで自動で進めてくれる機能で、同じく無料で頼める Muse との使い分けも説明している。",
+    "points": [
+      "Gemini のタスクでできること",
+      "Muse とは得意な仕事のタイプがちがうので、頼み分ける",
+      "使う前の注意点"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "Njm2YwlAH-0": {
+    "topic": "feature",
+    "summary": "ChatGPT の新モデル「GPT-6.3 Astra」が GPT-6.2 Astra と何が違うかを、使い方と料金とあわせて解説する動画。Claude Opus 5.5・Gemini 4 Neon も加えた4モデルに同じ指示を出して比べている。",
+    "points": [
+      "変わった点は、映像と音の理解・デザイン・長時間の作業",
+      "ホテル向けの提案資料を作らせて見比べる",
+      "3D（海辺の焙煎所）と、開発用の管理画面を作らせて比べる",
+      "動画の理解と料金の解説"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "174aDi-hIZI": {
+    "topic": "feature",
+    "summary": "Google が発表した「Gemini エージェント」と、役割ごとに AI の同僚を作れる「minis」を解説する動画。後半は dots・Muse・Duet・Grok Bot と、機能・使い勝手・料金・安全の仕組みを表で比べている。",
+    "points": [
+      "Gemini エージェントは、目的を渡すと最後まで進める仕事用のエージェント",
+      "minis には個人用とチーム用の2タイプがある",
+      "使えるのは Google Workspace の対象プラン。個人の AI Pro は対象外",
+      "5社の早見表（タイプ・話しかける場所・料金・使える量）"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "jCNZT2KqZt8": {
+    "topic": "feature",
+    "summary": "Google の画像生成AIの新モデル「Nano Banana 3」を実演で紹介する動画。無料でも使えると案内している。説明文が短く、詳しい内容は動画で確認が必要。",
+    "points": [
+      "Nano Banana 3 を実際に操作して見せる",
+      "無料でも試せる"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "dXujltzzTfo": {
+    "topic": "feature",
+    "summary": "Google の Gemini Notebook の2026年12月アップデートを10個解説する動画。Gemini 4 の推論モデルで、Google の内部テストではハルシネーションが Gemini 3 より93%減ったと報告されている。",
+    "points": [
+      "対象の Ultra ユーザーは、1つのノートブックに最大600ソースを入れられる",
+      "Python コードの実行による正確なデータ分析、Web 検索の切り替え",
+      "Nano Banana 3 によるコミック生成",
+      "バックグラウンド処理、Google Docs 連携、Google Play Books からの電子書籍の取り込み"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "LhH9XgHairI": {
+    "topic": "feature",
+    "summary": "3D生成AIの「Meshy」「TripoAI」「Hyper3D」で、同じイラストから作った3Dモデルを UE5 のゲーム上で比べる動画。ゲームで実際に使えるか、メッシュやリギングの精度を確かめている。",
+    "points": [
+      "女の子・騎士・ソウルライク系の3種類のキャラで比較",
+      "実際にゲームの中で動かしてみる",
+      "ゲーム開発向けのおすすめサービスをまとめる"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "5z9HJaUbcpE": {
+    "topic": "feature",
+    "summary": "OpenAI が12月12日に出した「GPT-6.3 Astra」で何が変わったかを解説する動画。動画と音をそのまま理解する力と、長時間働く Persistent モードが中心。",
+    "points": [
+      "動画と音を、文字に起こさずにそのまま理解する",
+      "Persistent モード：何時間も、ときには1日以上かけて仕事を続ける",
+      "Claude の Fable 5.2・Opus 5.5 との比較",
+      "使える場所と料金"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "zl4mPJ8Y1kQ": {
+    "topic": "feature",
+    "summary": "Google が12月10日に発表した「Gemini agent」と「minis」を、公式ブログをもとに解説する動画。Gemini に渡すものが「手順」から「目的」に変わるのがポイント。",
+    "points": [
+      "登場するのは Gemini agent・personal minis・team minis の3つ",
+      "個人用とチーム用で権限の設計が分かれている"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "EJ1qVi5AJZw": {
+    "topic": "feature",
+    "summary": "OpenAI の GPT-6.3 Astra の公式ガイドを解説する動画。プロンプトの書き方から、Codex の長時間タスク、Persistent mode の頼み方までまとめている。",
+    "points": [
+      "今のプロンプトから全般的な指示を外して比べてみる",
+      "音声と動画の渡し方",
+      "Persistent mode は Outcome・Constraints・Verification を伝えて頼む",
+      "API で組む人向けに、GPT-6.2 からの移行も説明"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "AIq4VGlOOw4": {
+    "topic": "feature",
+    "summary": "Muse の「スペース」で自分専用のアプリを5つ作る様子を、送った文とかかった時間つきで見せる動画。無料プランを使っている。",
+    "points": [
+      "英単語の4択ドリル（2分15秒）、買い物リスト（2分43秒）、歩数の記録とグラフ（3分19秒）、朝のボード（7分46秒）",
+      "同じ名前のスペースがあると、新しく作られずに書き替わることがある",
+      "頼んでいない「毎日の更新の予約」が増えていた例と、その確認・止め方"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "o01JSg3R4ts": {
+    "topic": "feature",
+    "summary": "Google の Gemini Notebook の新機能を解説する動画。最大600件のソースを使った調査や、インタラクティブな Web サイト・AI コミックの作成機能を紹介している。",
+    "points": [
+      "最大600件のソースで調査",
+      "Python によるデータ分析、Web 検索の切り替え、バックグラウンド処理",
+      "Web サイトと AI コミックの作成",
+      "音声チャットと Google の各種サービスとの連携"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "3n4XLUjjHNY": {
+    "topic": "feature",
+    "summary": "OpenAI が12月12日に公開した「GPT-6.3 Astra」の概要・使い方・活用例を3章で解説する動画。Codex や ChatGPT Work での使い方を説明している。",
+    "points": [
+      "見栄えのよいアプリ・3Dゲーム・Web サイトを作れる",
+      "動画と音声を関連づけて理解できる",
+      "Plus や Pro などの有料ユーザーは、前のモデルの3倍の利用枠",
+      "Codex・ChatGPT Work で使う方法"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "QecvBywEv_I": {
+    "topic": "feature",
+    "summary": "GPT-6.3 Astra の登場を速報で解説する動画。動画と音声を直接理解できる点、Codex の持続モード、利用枠が約3倍になる条件を取り上げている。説明文が短く、詳しい内容は動画で確認が必要。",
+    "points": [
+      "動画も音声も直接理解できる",
+      "Codex の持続モード",
+      "利用枠が約3倍になる条件"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "tjGMZWtabOA": {
+    "topic": "feature",
+    "summary": "ChatGPT の最新モデル「GPT-6.3 Astra」を実際に使って、進化した点を実演で解説する動画。3D と UI の出来が大きく上がったと紹介している。",
+    "points": [
+      "GPT-6.3 Astra を実際に操作して見せる",
+      "3D と UI の生成"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "R56RKdWmzzk": {
+    "topic": "feature",
+    "summary": "Google AI Ultra（Gemini のプラン）に入っている特典を全部まとめて、使い方を紹介する動画。AI とコード以外にも大きく12個の特典があり、単品の値段で数えると約66,000円分で「AI とコード」は約2割だと説明している。",
+    "points": [
+      "YouTube Premium、20TB のストレージ、Google Home／Health",
+      "Flow（動画・画像・音楽）、Cloud クレジット、Colab の GPU",
+      "Pro と Plus の人向けの違いも後半で説明",
+      "訂正：Carbon は Gemini アプリでは Ultra 限定だが、Antigravity では Google AI Pro でも使える"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "0EZe2gfE3Y8": {
+    "topic": "feature",
+    "summary": "Google の画像生成AI「Nano Banana 3」の便利な使い方を14個紹介する動画。後半は、作った8K画像から5カットを切り出し、動画生成AI「HappyWan」と組み合わせて16秒の観光動画を作っている（Higgsfield を使用）。",
+    "points": [
+      "商品の一部分だけを変える",
+      "1枚の写真から別のカメラアングルを作る",
+      "キャラクターにアニメーションをつける",
+      "8K画像から5カットを切り出して、HappyWan で動画にする"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "8eAqvS1znoc": {
+    "topic": "feature",
+    "summary": "最大45秒を1回で作れる新しい動画モデル「HappyWan」と Seedance 2.5 を、Topview の中で同じプロンプト・同じ設定で作り比べる動画（PR）。モデル名を伏せた A／B の3番勝負になっている。",
+    "points": [
+      "キャラクターシートやお店の画像を参照に入れて生成（720P・16:9・15秒）",
+      "会話・ダンス・多角度の3つを見比べる",
+      "HappyWan だけの「45秒を1回で」にも挑戦",
+      "用途別のおすすめと料金"
+    ],
+    "cats": [
+      "seedance",
+      "charanime"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "t1IRt_5oi9I": {
+    "topic": "feature",
+    "summary": "Google の画像生成AI「Nano Banana 3」の使い方を解説する動画。作ったあとに直したい所だけ直せて、レイヤー分けもできるようになった。バナーやチラシ作りにおすすめと紹介している。",
+    "points": [
+      "直したい所だけを直す部分編集",
+      "レイヤー分け",
+      "試すなら Gemini、しっかり作るなら Higgsfield という使い分け"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "DdXO4opH6Nk": {
+    "topic": "feature",
+    "summary": "Copilot の導入支援をしている会社が、実用的なおすすめ機能を紹介する動画（新オフィスの懇親会に密着）。説明文には機能の名前が書かれておらず、詳しい内容は動画で確認が必要。",
+    "points": [
+      "Microsoft Copilot のおすすめ機能を厳選して紹介"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "ESAT7cu95OA": {
+    "topic": "feature",
+    "summary": "Renoise のアプリを使い、スマホ1台だけで BGM・セリフつきの縦型ショート AI アニメを作る動画（PR）。モデルは HappyWan で、30秒の多角度ショートを1回の生成で作っている。",
+    "points": [
+      "ひと言お願いすると、Agent が計画して生成、自動で仕上げる",
+      "直したい所をマークすると、Agent が作り直して元の動画にはめ込む",
+      "相談はクレジットなし。生成の前にカードでクレジットを確認できる",
+      "使ってわかったコツ3つ"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "yBtDKj2aCD0": {
+    "topic": "feature",
+    "summary": "OpenAI の新機能「Skydive」を解説する動画。声で話しかけるだけで AI が PC の画面を操作してくれる機能で、速さと使い心地がとてもよいと紹介している。",
+    "points": [
+      "ChatGPT アプリの「Open Skydive」から始める",
+      "声で頼むと AI が PC の画面を操作する",
+      "Skydive 自身に声で頼んで、解説ノートを作らせている"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "_1NpY_J_tsk": {
+    "topic": "feature",
+    "summary": "ChatGPT の Codex と AI エージェントを使って、解説動画を作る方法を紹介する動画。台本・ナレーション・テロップ・BGM・動画編集までを AI と進め、最後は人が確認する。",
+    "points": [
+      "専用のプロンプトを使い、AI からの質問に番号で答えて進める",
+      "台本や音声を確認しながら作る",
+      "初心者でも進められる流れ"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "xPkdxwOCens": {
+    "topic": "feature",
+    "summary": "X のポストから Claude Duet の活用方法を集め、国内編と海外編に分けてまとめた動画（12/8 時点）。",
+    "points": [
+      "日本は「司令塔」（スマホの Duet から Claude Code を動かす）と「見回り・知らせる係」が中心",
+      "海外は「係（チャンネル）を並べて、まとめ役に束ねる」使い方が中心",
+      "共通の注意点は、どこまで任せるかと使用量",
+      "会社で使うなら、まず係を3つから"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "8lL6du-DYJI": {
+    "topic": "feature",
+    "summary": "Claude の AI 秘書「Claude Duet」の使い方と初期設定を解説する動画。日本でも11月26日から使えるようになり、今はウェイトリストなしで始められる。使用量を食う問題の止め方も見せている。",
+    "points": [
+      "最初の設定のままだと、頼んでいない時間にも動く",
+      "止めるのはスイッチ2つとプロンプト1つ",
+      "Duet から Claude Code に伝言を3往復させて、使った量は1週間の上限の1%",
+      "Claude Code との使い分け"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "NLJKbplsAiU": {
+    "topic": "feature",
+    "summary": "GPT-6.3 Astra の使い方を3つ、プロンプトつきで紹介する動画。広告動画・ゲーム・LP を作る方法を見せている。",
+    "points": [
+      "広告動画を作る",
+      "ゲームを作る",
+      "LP（ランディングページ）を作る"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "FZhrnrD_4cQ": {
+    "topic": "feature",
+    "summary": "Claude Code を使いこなすまでのロードマップを、レベル1〜5の5つのステップで解説する動画。実際の Claude Code で1つのフォルダを育てながら説明している。",
+    "points": [
+      "今の自分のレベルと、次にやることがわかる",
+      "今のレベルを判定するプロンプトを Claude Code に打つ",
+      "フォルダ（器）づくりから順番に進める"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "MNpEnbLpiKI": {
+    "topic": "feature",
+    "summary": "Google の Gemini Notebook の2026年12月アップデートから、Gemini 4 や AI コミックなど8つの改良点を解説する動画。数字は Google の内部テストでの主張として紹介されている。",
+    "points": [
+      "数百の文書にまたがる質問を、段階に分けて調べる",
+      "表計算のデータは Python コードを実行して処理する",
+      "Web 検索の切り替えで、アップロードした資料だけに限定できる",
+      "AI コミック生成、Google Docs への取り出し、電子書籍の取り込み"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "Esc5MuaS8S4": {
+    "topic": "feature",
+    "summary": "Claude Duet を使いこなすための最初の設定と、実際に任せていることを紹介する動画。Notion を真ん中に置いて、ほかの AI と情報を共有する使い方を説明している。",
+    "points": [
+      "最初にやっておきたい設定",
+      "議事録とジャーナリングの見回り",
+      "ほかの AI への振り分け、夕方の巻き取り",
+      "無料クレジットの注意点"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "4HkE7Q2we0U": {
+    "topic": "feature",
+    "summary": "Google Gemini のノートブックで、PDF・リンク・音声などの資料から映画風の動画を作る方法を解説する動画。Gemini 3・Nano Banana Pro・Veo 3 の役割や、料金と利用上限も紹介している。",
+    "points": [
+      "生成の前に「プロデューサーノート」を確認する",
+      "映画風の高品質な映像生成は、今は英語のみ。標準の解説形式は80以上の言語に対応",
+      "AI Ultra は1日最大20本の動画生成に対応（料金はインドでの例）",
+      "映画風の生成機能は18歳以上が対象"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "jJzHvwl5YZY": {
+    "topic": "feature",
+    "summary": "Anthropic 公式が勧める Claude Code の使い方を、社長の毎日の仕事に置き換えて紹介する動画。4つの仕事ごとに、実際に任せている形と、そのまま打てる一文を説明している。",
+    "points": [
+      "朝の確認：メール・Slack・カレンダーを読んで、返事が要るものと今日決めることを1通にまとめさせる",
+      "請求書、カードの仕訳の確認、会議のあとの仕事",
+      "何ができたら完了かを先に伝える。承認が要るものは並べるだけにして、判断は自分でする"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "hF5BKeIp9io": {
+    "topic": "feature",
+    "summary": "AI で作った大量の素材を Filmora 16 でまとめて、90年代風の架空ロボットアニメのオープニング映像（90秒）を作る動画（Filmora 提供）。47体のロボットの設定画・変形シーン・主題歌などを1本に仕上げている。",
+    "points": [
+      "AI メディア解析：大量の素材を解析して、タグ付けや素材検索に使う",
+      "AI カラーパレット：生成した素材ごとにちがう色味やトーンをそろえる",
+      "動画スナップショット：映像の一コマを画像で保存し、追加カットの制作に使う",
+      "素材の整理・色の統一・音楽との同期・演出は編集ソフトで行う"
+    ],
+    "cats": [
+      "charanime"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "y_XOUaZPQ7Y": {
+    "topic": "feature",
+    "summary": "ChatGPT の GPT-6.3 Astra で YouTube 動画を自動で作り、Claude Code と比べる動画。説明文は特典の案内が中心で、詳しい手順は動画で確認が必要。",
+    "points": [
+      "GPT-6.3 Astra で YouTube 動画を自動生成",
+      "Claude Code との比較"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "WB5RqI5QJ_Q": {
+    "topic": "other",
+    "summary": "生成AIの活用術についての書籍を紹介する動画。説明文は書籍やセミナーの案内が中心で、AIツールの具体的な使い方は書かれていない。",
+    "points": [],
+    "summarizedAt": "2026-12-15"
+  },
+  "O2Bo1rZpVHo": {
+    "topic": "feature",
+    "summary": "AI 動画生成ツール「Topview AI」で、最新モデル「T1」と Seedance 2.5 を使ってショートドラマを作る動画。1枚の静止画から、人物の動き・表情・カメラワークを生成している。",
+    "points": [
+      "Topview AI の操作方法",
+      "静止画から動画を作る",
+      "同じ静止画をもとに、T1 と Seedance 2.5 で作り比べる",
+      "生成した動画でショートドラマを作る"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "RZrISpYkHXY": {
+    "topic": "feature",
+    "summary": "Meta の AI「Muse」の連携機能「コネクター」を、無料プランで6つつないで試し、役に立った順にランキングにした動画。送った文とかかった時間もそのまま見せている。",
+    "points": [
+      "Instagram・Threads・Canva とつなぐ",
+      "Google カレンダー・スプレッドシート・ドライブとつなぐ",
+      "ネタ出し、数字のまとめ、投稿づくりを手伝ってもらう"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "NXFg__wMFQI": {
+    "topic": "feature",
+    "summary": "GPT-6.3 Astra の使い方を、ChatGPT の実際の画面で手順どおりに解説する動画。Plus は利用上限が3倍になり、動画を渡すとずれを秒数で指摘してくれる。",
+    "points": [
+      "使える人を確認する",
+      "手順1：Work に切り替える　手順2：6.3 Astra のパワーを選ぶ",
+      "手順3：動画を渡す　手順4：指摘を確かめる",
+      "使うときの注意点"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "tdzzDbFJPKo": {
+    "topic": "feature",
+    "summary": "ChatGPT の、時間のかかる作業を任せる「Work」の使い方を紹介する動画。ふつうのチャットとの違い、使えるプランと始め方、ブログの作業で任せられることを公式のヘルプと料金ページで確かめている。無料でも少し試せる。",
+    "points": [
+      "チャットと Work の使い分け",
+      "使えるプランと始め方",
+      "ブログの作業で任せられること",
+      "使うときに気をつけることと、使う前のチェック表"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "CZuuvkHPJEA": {
+    "topic": "feature",
+    "summary": "GrokBot の使い方を10個に絞って初心者向けに紹介する動画。FX の情報整理・アプリ開発の補助・ガジェット調査でどう使い分けるかを説明している。売買判断は丸投げせず、確認しやすい形で任せる考え方。",
+    "points": [
+      "役割を1つに絞り、出典や日時などのルールを先に決める",
+      "FX の朝チェックリスト、開発のエラー整理、ガジェットの比較表",
+      "定期レポートや複数ボットの相互チェック。最後は人が確認する",
+      "口座情報やパスワードは渡さない"
+    ],
+    "summarizedAt": "2026-12-15"
+  },
+  "rEid5OcnbLw": {
+    "topic": "feature",
+    "summary": "Seedance 2.5・2.0 の使い方を、seedance2.media の生成画面で6ステップ（モデル・モード・プロンプト・設定・画像・生成）に分けて解説する動画。2026年12月5日に確認した内容。",
+    "points": [
+      "モデル：2.5 標準（最長30秒・720p）、2.5 Flash（約2倍の速さ）、2.0（最長15秒・4K 対応）、2.0 Mini（低コスト版）",
+      "モード：テキストから動画／画像から動画（最初と終わりのフレームを指定）／オムニ参照（画像を2枚以上入れて @Image1 のように呼び出す）",
+      "プロンプトは最大2,000文字。文は2〜4つで足りる"
+    ],
+    "summarizedAt": "2026-12-15"
   }
 };

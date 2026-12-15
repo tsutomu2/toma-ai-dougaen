@@ -167,6 +167,14 @@ window.GLOSSARY = {
     { "term": "dots（ChatGPT）", "kana": "ドッツ", "cat": "サービス名",
       "toma": "たのんでおくと、決めた時間に見てきて知らせてくれる ChatGPT の AI 秘書だよ。",
       "body": "ChatGPT のAI秘書の機能。1つ1つを「dot」と呼ぶ。Gmail などのアプリをつないで仕事を頼んでおくと、決めた時間に確かめて知らせてくれる。2026年12月に Plus プランでも使えるようになった。メールで仕事を頼める「Dotmail」（Pro・Business プランのみ）も紹介されている。",
-      "match": ["dots", "Dots", "Dotmail"] }
+      "match": ["dots", "Dots", "Dotmail"] },
+    { "term": "GPT-6.3 Astra", "kana": "ジーピーティー6.3 アストラ", "cat": "サービス名",
+      "toma": "動画や音をそのまま見たり聞いたりできる、ChatGPT の新しいモデルだよ。",
+      "body": "OpenAI が2026年12月12日に出した ChatGPT の新しいモデル。動画と音を文字に起こさずに理解でき、何時間も仕事を続ける「Persistent モード」がある。Plus や Pro などの有料ユーザーは、前のモデル（GPT-6.2 Astra）の3倍の利用枠と紹介されている。",
+      "match": ["GPT-6.3", "Astra", "アストラ"] },
+    { "term": "HappyWan", "kana": "ハッピーワン", "cat": "サービス名",
+      "toma": "長めの動画を1回で作れるんだって。ぼくも動かしてほしいな、ふぁ〜。",
+      "body": "最大45秒の動画を1回で作れると紹介されている、新しい動画生成モデル。Topview・Higgsfield・Renoise などのサービスの中で使う紹介が多く、Seedance 2.5 と作り比べる動画もある。",
+      "match": ["HappyWan"] }
   ]
 };
