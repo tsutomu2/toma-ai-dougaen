@@ -7789,5 +7789,172 @@ window.SUMMARIES = {
       "testus のおまかせ採点設定"
     ],
     "summarizedAt": "2026-12-15"
+  },
+  "a1JAt2a0ahU": {
+    "topic": "feature",
+    "summary": "OpenAI の新モデル GPT-6.3 Astra を Codex で使い、宇宙戦争ゲーム「PERIHELION」を作ってみた検証動画です。実際に送ったプロンプト、完成までの時間やトークン数・利用量、できたゲームのプレイを紹介しています。",
+    "points": [
+      "Codex で GPT-6.3 Astra にゲーム制作をまかせる",
+      "実際に送ったプロンプトを公開",
+      "約4時間で完成。トークン数と利用量も紹介"
+    ],
+    "cats": [
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "4foCy0rZyKE": {
+    "topic": "feature",
+    "summary": "Claude Code チームのアディ・オスマニさんの X 投稿「Your Ambition is your Agent's Bottleneck」を8つの視点で解説する動画です。AI エージェントに小さな仕事ばかり任せていないか、もっと大きく任せるにはどうするかを考えます。",
+    "points": [
+      "「AIは小さな仕事向き」という思い込みを見直す",
+      "大きく任せるとまちがいも増えるので注意",
+      "AIにできなかったことは書き残しておく"
+    ],
+    "cats": [
+      "claude"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "aifTV4z9psc": {
+    "topic": "feature",
+    "summary": "CapCut デスクトップ版に来た音声生成「Seed Audio 1.5」の紹介です。1つのプロンプトから、複数キャラのセリフ・音楽・環境音・効果音をまとめて作れます。",
+    "points": [
+      "タイムスタンプで効果音や音楽のタイミングを調整",
+      "声・効果音・音楽を別トラックで出力して編集できる",
+      "最大6つの参照、ボイスクローン、最大6分の生成、30言語の吹き替えに対応"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "8KIwq3YrWDE": {
+    "topic": "feature",
+    "summary": "X で話題の、Meta の Muse の中に好きなキャラが出迎える「ソシャゲ風ホーム」を作る使い方の紹介です。スペースの機能で作るしくみと頼み方を再現しながら説明しています。",
+    "points": [
+      "Muse の「スペース」機能でホーム画面を作る",
+      "ボタンから予定や家計簿の画面を開けるようにする",
+      "雰囲気を伝える言葉と、気をつけることも解説"
+    ],
+    "cats": [
+      "muse"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "GEta4un6Y0s": {
+    "topic": "feature",
+    "summary": "OpenAI の新モデル GPT-6.3 Astra を徹底解説する動画です。Claude Fable 5.2 や Gemini 4 Neon とくらべています。",
+    "points": [
+      "GPT-6.3 Astra の特徴を解説",
+      "Claude Fable 5.2・Gemini 4 Neon と比較"
+    ],
+    "cats": [
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "BC2pLbh1aAA": {
+    "topic": "feature",
+    "summary": "Apple Watch に対応した Grok Bot アプリのハンズオンです。インストールから設定、通話履歴の見方、ウォッチから Claude Code と Codex を動かす実演まで紹介しています。",
+    "points": [
+      "コンプリケーションから1タップでボットに通話",
+      "ボットごとにボイス・スピード・言語を設定",
+      "ウォッチから Claude Code・Codex を起動して成果物を確認"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "HTPttsOGJsg": {
+    "topic": "other",
+    "summary": "iOS 27.3 の新機能15個を紹介する動画です。Safari やスタンバイ、ヘルスケアなど iPhone 全体の変更が中心で、Siri AI の強化も一部で取り上げています。",
+    "points": [],
+    "summarizedAt": "2026-12-16"
+  },
+  "uEAsMPyqwBk": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」を、公式情報と Mac での実演で解説する動画です。声で話しかけるだけでパソコンを操作してくれます。",
+    "points": [
+      "従来の Computer Use との違いを解説",
+      "対象プラン・利用枠と実務での注意点",
+      "天気の図解・Gmail 送信・YouTube 分析・スプレッドシート整理を実演"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "YisFjQbWMdo": {
+    "topic": "other",
+    "summary": "Muse に準備されているとみられる未発表の5機能（会議参加・ゲーム・予約・カード保管庫・動画編集）を、海外メディアの情報からまとめた動画です。Meta はまだ発表していません。",
+    "points": [],
+    "summarizedAt": "2026-12-16"
+  },
+  "_5WUNJ8xMcs": {
+    "topic": "feature",
+    "summary": "Google が Gemini アプリで使える個人向け「Gemini エージェント」を発表。文字でも声でも1つの会話のまま、予定やメールの用事を先回りして進めてくれます。",
+    "points": [
+      "朝のまとめと「任せる」しくみで用事を進める",
+      "Gemini Live もエージェントに（日本も順に配信中）",
+      "Agent タブは米国などから。日本は来年初め以降の予定"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "xR_49iSs3TQ": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」を徹底解説する動画です。声でパソコンを操作できる新しい使い方を紹介しています。",
+    "points": [
+      "声だけでパソコンを操作できる",
+      "Skydive の基本を解説"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "Fo539nL3F0c": {
+    "topic": "feature",
+    "summary": "Meta の AI 秘書「Muse」を無料アカウントのまま使い、仕事で使える10の使い方を頼み方つきで実演する初心者向け動画です。",
+    "points": [
+      "見積もり書のミスチェック、売上データの集計、会議メモから議事録",
+      "お店・ホテル探し、サブスクの洗い出し",
+      "勝手に連絡させない一言、定期タスクの止め方、無料と有料の違い"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "XBNrCrCpxBM": {
+    "topic": "feature",
+    "summary": "Google Gemini Notebook の2026年11月のアップデートで増えた10の機能を紹介する動画です。",
+    "points": [
+      "資料からウェブサイトや学習用ダッシュボードを作る",
+      "フラッシュカード・動画要約の生成、リアルタイム音声で質問",
+      "講義録音の活用、Google Workspace 連携、Python でデータ分析"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "5QkRhTO6PLk": {
+    "topic": "feature",
+    "summary": "Google Workspace に順次提供される Gemini エージェントの解説です。Gmail・ドキュメント・スプレッドシートなどを横断してタスクを進めます。",
+    "points": [
+      "メール対応や会議調整をまかせる活用例",
+      "クラウドで動くエージェントの記憶機能、個人用・チーム用の「ミニズ」",
+      "管理者向けのコントロール、外部ツール連携、提供時期"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "vRhFP4-nIpc": {
+    "topic": "feature",
+    "summary": "Roblox スタジオで、自作キャラに AI でアニメーションをつける方法を解説するシリーズ「アニメーション編」です。",
+    "points": [
+      "自作キャラに AI でアニメーションをつける",
+      "前回は Tripo と Blender で3Dキャラを作成"
+    ],
+    "cats": [
+      "charanime"
+    ],
+    "summarizedAt": "2026-12-16"
+  },
+  "bQy5nGLqZOM": {
+    "topic": "feature",
+    "summary": "Cursor（2026年11月30日に Grok Build へ改名）の超入門です。無料でできる範囲と、最初の設定を公式ドキュメントをもとに解説しています（実機では試していないとのこと）。",
+    "points": [
+      "基本の流れは Plan Mode・承認・チェックポイント",
+      "ルールと MCP の足し方",
+      "つまずきやすい設定を紹介"
+    ],
+    "summarizedAt": "2026-12-16"
   }
 };
