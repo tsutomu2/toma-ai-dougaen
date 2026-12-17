@@ -7956,5 +7956,375 @@ window.SUMMARIES = {
       "つまずきやすい設定を紹介"
     ],
     "summarizedAt": "2026-12-16"
+  },
+  "4pSfxuHYUVI": {
+    "topic": "other",
+    "summary": "OpenAI の GPT-6.3 Astra の登場が与える影響や今後の予測を解説する動画です。",
+    "points": [
+      "24時間動く Persistent mode やベンチマーク・コストの話題",
+      "他社モデルとの勢力図や今後の見通し"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "ByBcFwGXOXQ": {
+    "topic": "other",
+    "summary": "GPT-6.3 Astra を題材にした未来シミュレーション（フィクション）の動画です。",
+    "points": [
+      "実在の研究をもとにした架空の物語"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "2LPAM2V2zBY": {
+    "topic": "feature",
+    "summary": "Claude Code・Codex・Kiro などを使った AI 駆動開発の3つの原則を紹介する動画です。",
+    "points": [
+      "AI 駆動開発で押さえたい3つの原則",
+      "Claude Code・Codex・Kiro が題材"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "n1CgwL5cWdY": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」に仕事を任せてみる動画です。",
+    "points": [
+      "Skydive に音声で指示して作業を任せる",
+      "業種別にどう頼むかの活用例",
+      "トークン消費がかなり激しい点が欠点"
+    ],
+    "cats": [
+      "new",
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "4sfeJ23qNhI": {
+    "topic": "feature",
+    "summary": "Higgsfield で使える動画生成モデル Black Falcon（HappyWan）を、Seedance 2.5 と同じプロンプトで比べる動画です。",
+    "points": [
+      "1回で45秒生成、最大70点の素材を参照できる",
+      "怪獣・カメラワーク・変身表現・アニメ作例で比較",
+      "見つかった欠点2つも紹介"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "xkz10zgT59U": {
+    "topic": "feature",
+    "summary": "Dreamina Marketing Studio と Seedance 2.5 で、商品画像1枚からショートドラマ風の広告を作る方法を紹介する動画です。",
+    "points": [
+      "商品画像とプロンプトからドラマ広告を作る",
+      "同じストーリーで、商品画像とプロンプト2行を変えるだけで3種類の広告に",
+      "折りたたみ傘・携帯カイロ・シミ抜きペンの作例"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "OiSuqq104CQ": {
+    "topic": "feature",
+    "summary": "GPT-6.3 Astra を Codex のパーシステントモードで動かし、3Dオープンワールドゲームを1時間放置で作らせた実験です。",
+    "points": [
+      "空のフォルダと頼む文だけを渡して1時間任せる",
+      "途中のコマンド・進捗報告・画面のスクショをすべて記録",
+      "Codex CLI と ChatGPT Plus で実施"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "ovtCjGTJ3MU": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」がどんなものかを、実際に動かしながら解説する動画です。",
+    "points": [
+      "Skydive とは何か",
+      "起動のしかたと実際の操作"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "eBNC3ZvestM": {
+    "topic": "feature",
+    "summary": "Claude の公式ガイドをもとに、Claude Code に仕事を任せる使い方15選を紹介する動画です。",
+    "points": [
+      "Claude にインタビューさせて考えをまとめる",
+      "終わったら確認方法と結果（スクショや数字）を見せさせる",
+      "いつもの作業をスキルにする・毎朝の秘書メモ・スマホから資料作成"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "vwgumfVxnbM": {
+    "topic": "feature",
+    "summary": "Google スプレッドシートの新しい AI 機能「Sheets canvas」で、日本語で頼むだけで表を管理画面のようなアプリにする方法を試す動画です。",
+    "points": [
+      "日本語1行で表をアプリ化",
+      "試す前にハマる2つの罠",
+      "無料ソフトとの比較と、有料 Excel をやめていい人の境界線"
+    ],
+    "cats": [
+      "new",
+      "gemini"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "oa0sgHMUJGo": {
+    "topic": "feature",
+    "summary": "動画生成 AI「Kling 4.5」（Preview）で最大45秒の動画を作り、特にアニメ表現を検証する動画です。",
+    "points": [
+      "戦闘・スポーツ・日常コメディ・短編アニメ・商品CMをテキストだけで生成",
+      "480p のドラフトモードでクレジットを節約",
+      "人物の一貫性や参照機能の弱点も紹介"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "GqPRR7R86SI": {
+    "topic": "feature",
+    "summary": "Anthropic の公式ブログ「Rethinking Claude Code best practices」をもとに、Claude Code の使い方の新しい考え方を解説する動画です。",
+    "points": [
+      "舵取り・許可・ダメ出し・確認・始めるの5つの仕事が人間からAI側へ移った流れ",
+      "許可はオートモードに任せる（危ないコマンドに気づいた割合 人間14%・オートモード89%）",
+      "ルールと環境、テストやレビュアーで品質を守る"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "niuE5pAS47o": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」に、Mac の面倒な作業を9つ任せて時間を測った検証動画です。",
+    "points": [
+      "ファイルの種類別整理と名前の付け直し",
+      "Safari で調べて Excel の表とグラフにまとめる",
+      "動画の切り出しやスライド作りも任せる"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "2N8L1_whT_U": {
+    "topic": "feature",
+    "summary": "Google Workspace（Gmail・ドキュメント・スプレッドシート・Meet）と Gemini を連携させて時短する5つの機能を、画面操作付きで解説する動画です。",
+    "points": [
+      "「@」呼び出しや Gemini サイドパネルで資料作成・売上分析",
+      "Meet の対面会議メモで文字起こし・議事録・お礼メール下書き",
+      "Gemini 画面共有で数式や GAS のエラーを解決"
+    ],
+    "cats": [
+      "gemini"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "TAYZky3EBpI": {
+    "topic": "feature",
+    "summary": "Claude Code を使うときのフォルダ設計の考え方を紹介する動画です。",
+    "points": [
+      "Claude Code のフォルダの分け方・置き方"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "QzaMfVfrzi4": {
+    "topic": "feature",
+    "summary": "ChatGPT・Gemini・Claude の最新の個人向けプランを、チャットと AI エージェントの使い方別に比べる動画です。",
+    "points": [
+      "使い方によって課金すべき AI が変わる",
+      "3社の個人向けプランの比較"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "YsSCbonHyzM": {
+    "topic": "feature",
+    "summary": "Higgsfield の「Kling 4.5」で、最初の1枚から45秒のバトルアニメを作る流れと、Seedance 2.5・MiniMax H3・MAGI-2 とのアニメ比較を紹介する動画です。",
+    "points": [
+      "最初の1枚から45秒アニメを作る手順",
+      "Seedance 2.5・MiniMax H3・MAGI-2 とアニメ表現を比較",
+      "クレジットの目安"
+    ],
+    "cats": [
+      "new"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "d0rasj7ggp0": {
+    "topic": "other",
+    "summary": "フリーアナウンサー3人が Gemini の使い方を語るトーク番組です。",
+    "points": [
+      "手続きや自宅トラブルの相談、毎朝のニュース自動配信などの体験談"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "rvrRaMgMkbU": {
+    "topic": "feature",
+    "summary": "Chrome の Gemini に追加されたスキル機能のアップデートを解説する動画です。",
+    "points": [
+      "参照ファイルの追加、チャットでのスキル作成、状況に応じた自動適用",
+      "スキルを確実に使ってもらうための説明欄の書き方",
+      "管理画面の開き方・セキュリティ・制限事項"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "FK7ddsoxWZs": {
+    "topic": "feature",
+    "summary": "Google Gemini の仕事で使える便利な機能を解説する動画です。",
+    "points": [
+      "業務効率化に役立つ Gemini の使い方"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "GhIvrcaIs38": {
+    "topic": "feature",
+    "summary": "Gemini の新しい画像生成「Nano Banana 3」の使い方を、基本から編集テクニックまで解説する動画です。",
+    "points": [
+      "テキストからの生成とアスペクト比の設定",
+      "文字指示での修正、スタイル変更、部分選択での色変更・消去、縦長への変換",
+      "レイヤー分け・背景透過PNG・GIF アニメ化"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "_sgPe_Tq8us": {
+    "topic": "feature",
+    "summary": "Gemini Notebook（旧 NotebookLM）に推論モデル Gemini 4 と新機能が入ったアップデートを紹介する動画です。",
+    "points": [
+      "最大600件のソースを横断する検索と数値データの計算",
+      "根拠リンクの改善、ウェブ検索オフ設定、バックグラウンドでの回答完了",
+      "5ページのホラーコミック制作例と活用の5ステップ"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "rJeZMqqg6Uk": {
+    "topic": "feature",
+    "summary": "無料版 Gemini でできる活用方法12選を実演しながら紹介する動画です。",
+    "points": [
+      "写真や PDF の読み取り、YouTube 動画の要約、英語メール作成",
+      "Deep Research・Canvas・画像や音楽の生成・ガイド付き学習",
+      "Gemini Live や Notebook、無料版と有料版の違い"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "LBOlul3sMcM": {
+    "topic": "other",
+    "summary": "Claude と OpenAI の数学証明への取り組みの違いから、AI との付き合い方を考察する動画です。",
+    "points": [
+      "リーマン予想などをめぐる両者のアプローチの違い"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "9GcQ4gtkyr0": {
+    "topic": "feature",
+    "summary": "Claude の Projects 機能で、作業を複数のスレッドに分けて同時に進める使い方を紹介する動画です。",
+    "points": [
+      "プロジェクトを作ってスライド作りを実演",
+      "Claude が自動でスレッドを分けて並行作業",
+      "使えるプランと使用量、共有メモリ、プロジェクト別の指示"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "ULF_LZ96XCA": {
+    "topic": "feature",
+    "summary": "Plus プランで使えるようになった ChatGPT の「dots」に任せると楽なことを50個試した動画です。",
+    "points": [
+      "チャットを閉じている間も動く専用の助手",
+      "見張って知らせる・決まった時に届ける・作ってもらう・調べて確かめるの4つの任せ方",
+      "天気やごみの日の知らせ、予定のかぶり探し、書類の書き忘れ探しなど"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "88TzeCNdh3U": {
+    "topic": "feature",
+    "summary": "Google の新しい音声 AI「Gemini 4 Live」と通訳用の「Gemini 4 Live Translate」を試した動画です。",
+    "points": [
+      "無料で試せる場所（アプリと Google AI Studio）と料金",
+      "AI Studio で英会話の相手にする方法",
+      "日本語で話すと英語の声で返る同時通訳"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "dljuQK40mXI": {
+    "topic": "feature",
+    "summary": "Gemini 4 の4つのモデル（Hydrogen・Neon・Argon・Carbon）の使い分けと活用術7選を紹介する動画です。",
+    "points": [
+      "Pro／Flash から変わった新しいモデル名の整理",
+      "4モデルの使い分け",
+      "活用術7選"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "bVtSeb9AykY": {
+    "topic": "feature",
+    "summary": "iPhone の Gemini アプリの設定画面にある19項目を、上から順に全部開いて解説する動画です。",
+    "points": [
+      "使用量上限（5時間と1週間）や通知・音声の設定",
+      "Task・Gem（スキルに変更）・Gmail とのアプリ連携",
+      "カスタム指示で返事を変える書き方"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "6wiDiSbPvqo": {
+    "topic": "feature",
+    "summary": "Google の新しい AI「Gemini 4 Neon」で何が変わったか、仕事と暮らしの使い方5つと料金を解説する動画です。",
+    "points": [
+      "Neon と Carbon・Hydrogen の違い",
+      "明細・見積もり・提案書・最終チェック・自分の口調の文章への活用",
+      "料金とプラン"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "ye_cI6beFsU": {
+    "topic": "feature",
+    "summary": "OpenAI の GPT-6.3 Astra を Claude Fable 5.2・Opus 5.5 と、性能・コスト・新機能で比べる動画です。",
+    "points": [
+      "コーディング性能と API 単価・実際にかかった費用の比較",
+      "動画と音の同時分析",
+      "Codex・API の長時間モード"
+    ],
+    "cats": [
+      "new",
+      "chatgpt",
+      "claude"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "0l--MLkeQf0": {
+    "topic": "feature",
+    "summary": "ChatGPT に質問を足していくほど答えがズレる理由と、最初の頼み方のコツを解説する動画です。",
+    "points": [
+      "相手・目的・条件・形の4つを最初に1回で伝える",
+      "条件は数字で3つまでにしぼる",
+      "ほしい形は見本を1つ見せる"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "QuUjWZRyJck": {
+    "topic": "feature",
+    "summary": "Grok の画像・動画生成機能「Grok Imagine」の使い方を超初心者向けに解説する動画です。",
+    "points": [
+      "実際の画面で画像・動画を作る手順",
+      "ショート動画の量産、SNS 投稿文、サムネイル素材づくりへの活用"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "RZ1-cQjmmM8": {
+    "topic": "feature",
+    "summary": "スマホで ChatGPT を始める手順と、最初にやる設定、ブログへの使い方を紹介する初心者向け動画です。",
+    "points": [
+      "公式アプリの見分け方と始め方",
+      "カスタム指示・学習の設定・一時チャットの3つの設定",
+      "ネタ出し・構成・見直しの3つのブログ活用"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "d-lMripLRKU": {
+    "topic": "feature",
+    "summary": "ChatGPT の Chat と Work が1つになる変更と、利用枠が減る使い方・残りの見方を整理した動画です。",
+    "points": [
+      "上位モデル・音声・画像生成・Codex の作業は共通の利用枠を使う",
+      "Instant の文字チャットは無制限",
+      "残りは「設定 → 使用状況」で確認"
+    ],
+    "summarizedAt": "2026-12-17"
+  },
+  "Th7WvvuUkHM": {
+    "topic": "feature",
+    "summary": "Grok Bot / Grok Build の今週の重要アップデート3つを、使い方と注意点つきで整理した動画です。",
+    "points": [
+      "チャットの自動承認と Team 共有",
+      "「yes」での決済と Outlook の自動化",
+      "スマホアプリの活用と PC との違い"
+    ],
+    "summarizedAt": "2026-12-17"
   }
 };
