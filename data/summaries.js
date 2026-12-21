@@ -8532,5 +8532,452 @@ window.SUMMARIES = {
       "Edimakor で動画にし、同じ主人公で新しいエピソードを続ける"
     ],
     "summarizedAt": "2026-12-18"
+  },
+  "L8LKnFfBwS0": {
+    "topic": "feature",
+    "summary": "同じ週に発表された「声」の新機能として、Claude のクイックライト・ライブ翻訳・60言語への拡大と、ChatGPT の新しい音声モデル GPT‑Live‑1.2（聞く・話す・見るを同時に）を公式発表をもとに比べて解説する動画。",
+    "points": [
+      "Claude のクイックライトで、キーボードを使わずに声で入力できる",
+      "GPT‑Live‑1.2 は評価表で「聞き分け」が 60.0→94.0 と大きく伸びた（OpenAI 発表の値）",
+      "2社の新機能の違いと、頼み方の3つのコツ・発表にある弱点を整理"
+    ],
+    "cats": [
+      "new",
+      "claude",
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "muYpY7Qe8x0": {
+    "topic": "feature",
+    "summary": "ByteDance の新しい動画生成モデル Seedance 2.6 を Dreamina で使い、ポータブルプロジェクターの商品広告を作った動画。Codex と Dreamina MCP & CLI をつないで AI エージェントから直接生成する方法と、Seedance 2.0・2.5・2.6 の比較も紹介。",
+    "points": [
+      "同じ商品画像・同じプロンプトで Seedance 2.0／2.5／2.6 を比べ、形・カメラワーク・光の反射・一貫性を検証",
+      "Dreamina MCP & CLI を Codex につなぎ、画像・動画・音声の生成をエージェントから呼び出す",
+      "MCP & CLI 経由だと Seedance 2.6 のクレジット消費が20%割引などの特典がある（PR）"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "HiKRWjWJSgY": {
+    "topic": "other",
+    "summary": "ChatGPT が Mac を直接操作する新機能「Skydive」の公式データを紹介しつつ、仕事や業界への影響・今後の予測を中心に語る動画。",
+    "points": [],
+    "summarizedAt": "2026-12-21"
+  },
+  "KtTHH4asU_w": {
+    "topic": "feature",
+    "summary": "AI エージェントの Codex に DAW ソフト REAPER を操作させ、曲の方向性を伝えて現代的な J-POP にミックスしてもらった検証動画。Cubase で作った人間のラフミックスと聴き比べる。",
+    "points": [
+      "トラック整理・音量調整・ボーカルのエフェクト選び・キックとベースのサイドチェインまで AI が作業",
+      "モデルと思考量、曲調と仕上がり、使うプラグインを指定してから依頼する",
+      "REAPER を選ぶ理由や、操作を覚える必要があるかも解説"
+    ],
+    "cats": [
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "zF-zzXzyOUg": {
+    "topic": "feature",
+    "summary": "ChatGPT の活用方法6つを紹介する動画。動画編集、3Dモデル作り、動画のファクトチェックなど、実用的になってきた使い方を解説。",
+    "points": [
+      "ChatGPT で動画編集がかなり実用的になった。AI 編集の質を上げるコツと指示の出し方",
+      "3Dモデルが誰でも作れる",
+      "動画のファクトチェックの精度が高い"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "1cLCpZtmzmQ": {
+    "topic": "feature",
+    "summary": "Google Keep と Gemini を連携し、日々のメモを業務に活かす使い方を実画面で解説する動画。Gemini Notebook（旧 NotebookLM）との使い分けや、メモを Gemini の「スキル」にする手順も紹介。",
+    "points": [
+      "スマホの1行メモから、自分の視点に合った発信企画を作る",
+      "普段の言い回しメモを読み込ませて、自分らしいメール返信を下書き",
+      "週報のルールメモを Gemini の「スキル」に登録して週報作りを自動化"
+    ],
+    "cats": [
+      "gemini"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "x8547-lyOtY": {
+    "topic": "feature",
+    "summary": "ChatGPT の最新モデル GPT-6.3 Astra で作ったアウトプットを見せながら、何がどう変わったかを解説する動画。",
+    "points": [
+      "GPT-6.3 Astra で作ったゲームで実際に遊んでみる",
+      "仕事を任せてみた結果と、数字で見る変化",
+      "提案と自己チェックの様子も紹介"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "w46G94rlGbU": {
+    "topic": "feature",
+    "summary": "GPT-6.3 Astra にいろいろ任せて、動画生成 AI を使わずに映像を作らせたデモ動画。GPT-6.2 Astra との性能・制作時間・使用量の比較や、長時間作業を任せる「Persistent モード」も紹介。",
+    "points": [
+      "長時間の作業を任せられる Persistent モードの使い方",
+      "動画と音声をどこまで理解できるかを検証",
+      "声で PC を操作する Skydive の実演と、ChatGPT・Codex の利用枠を節約する設定、指示のコツ"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "zDZr7u39MyQ": {
+    "topic": "feature",
+    "summary": "Claude Code を便利にするプラグイン20個を、レベル別の使い方とインストールコマンド付きで紹介する動画。入れすぎたときの注意点も解説。",
+    "points": [
+      "公式マーケットのものは /plugin → Discover から名前で探して入れられる",
+      "Claude Code Setup、document-skills、Frontend Design、Superpowers、Security Guidance、CLAUDE.md Management などを紹介",
+      "公式コマンドが通らないときは先に /plugin marketplace add anthropics/claude-plugins-official を実行"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "26hGhE5208U": {
+    "topic": "feature",
+    "summary": "Meta の Muse の「スペース」機能の仕組み（2つのタイプ・保存場所・更新）を解説し、機能的に便利な使い方を5つ紹介する動画。",
+    "points": [
+      "ニュースフィードや Muse 自身のダッシュボードをスペースで作る",
+      "1日の行程表、固定費・サブスク一覧をまとめる",
+      "学習ストックとして使う。無理して使わなくてもよいという注意も"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "RBDi26u1xIc": {
+    "topic": "feature",
+    "summary": "Gemini Notebook の新機能「コミック」で、資料やマニュアルを漫画にする方法を解説する動画。Canvas で作ったページめくり・男女別 AI 音声読み上げアプリも実演。",
+    "points": [
+      "資料を読み込ませ、画風や登場人物を指定するだけで漫画ができる",
+      "コマ数の調整や、セリフ・イラストの部分修正もできる",
+      "名刺管理アプリやセキュリティガイドラインの漫画化例。社内周知や研修に使える"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "Rs1J8y7gQPw": {
+    "topic": "feature",
+    "summary": "ChatGPT の PC 操作機能「Skydive」の Windows 版を、月3,000円の Plus プランで実機検証した動画。声なしでの事務作業や、画面に矢印で教えてくれる機能を試している。",
+    "points": [
+      "声も手も使わずに事務作業がどこまで終わるかを検証",
+      "操作せずに画面の矢印で教えてくれる、もう1つの機能",
+      "ゲームや Amazon 調査の結果、利用枠の注意点と1月3日までの使い方"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "Mn6ZwwDgVHQ": {
+    "topic": "feature",
+    "summary": "CapCut の Web 版「動画スタジオ」で Seedance 2.6 を使い、実写風の背景でアニメキャラが動く70秒のアニメを作った動画。素材の配置から生成まで4ステップで解説。",
+    "points": [
+      "キャラクターシート・背景（Nano Banana Pro で作成）・セリフ音声を1枚のキャンバスに並べる",
+      "Reference で素材を選び、文中で @ で呼び出して役割を書き、「何秒〜何秒にどのカメラで何が起きるか」を7ショット分書く",
+      "Seedance 2.6・16:9・30秒・720p で3本に分けて生成。カメラが切り替わっても顔と衣装がそろい、音声どおりに口も動いた"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "cyIfhkofj54": {
+    "topic": "feature",
+    "summary": "Microsoft Copilot の新機能「スキル」を解説する動画。繰り返す依頼をスキルにする考え方と、スキルの作り方を紹介。",
+    "points": [
+      "毎回同じ依頼をする作業をスキルにまとめる",
+      "スキルの作り方を手順で解説",
+      "プロンプト集の代わりになる使い方"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "VBunSpRSQEY": {
+    "topic": "feature",
+    "summary": "大型アップデートした Gemini を自分専用に使うための設定6つを実演で解説する動画。AI エージェント機能「タスク」で議事録から提案資料を作る方法も紹介。",
+    "points": [
+      "アプリ連携（Gmail・カレンダー・ドライブ）、カスタム指示、メモリーを設定する",
+      "ノートブックで社内資料をもとに企画書をチェック、スキルで議事録や日報を効率化",
+      "チャット履歴を残したまま AI の学習への利用をオフにする設定も解説"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "1I4IfUSrCpg": {
+    "topic": "feature",
+    "summary": "話しかけるだけで Mac を操作する OpenAI の新機能「Skydive」の使い方と、Computer use・Codex との使い分けを解説する動画。",
+    "points": [
+      "レシートの整理と仕訳、各社の料金をスプレッドシートにまとめる、Claude Code の操作などを実演",
+      "アプリの使い方を聞くと、画面に線や矢印を書いて教えてくれる",
+      "隣で手伝ってもらうなら Skydive、仕事を任せるなら Computer use や Codex という使い分け"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "oyGae7Tu1Qw": {
+    "topic": "other",
+    "summary": "ChatGPT Plus の利用枠変更への不満と、Gemini に乗り換えるべき理由を語る動画。",
+    "points": [],
+    "summarizedAt": "2026-12-21"
+  },
+  "A6o0niy6l0Q": {
+    "topic": "feature",
+    "summary": "自分の PC で AI を動かす「ローカルAI」の仕組み・始め方・モデル選びを、非エンジニア向けに体系的に解説する動画。Ollama や LM Studio、自社専用モデル作り（LoRA）、Mac mini 中心の構成まで紹介。",
+    "points": [
+      "始め方を実演し、MoE やモデルのサイズ感などの基本用語を解説",
+      "Qwen・Gemma などの主要モデルと、用途特化モデル8領域",
+      "LoRA での自社専用モデル作りと、クラウドと組み合わせるハイブリッド運用"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "qQ_fy13uMpI": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「SkyDive」で、声だけで Mac を操作する様子を Canva や Affinity で実演する動画。できることと AI の使用量にも触れている。",
+    "points": [
+      "声で Canva にスライドを作る",
+      "ダークモードの場所を聞いて切り替える、作業の途中で指示を変える",
+      "画像編集・表計算・動画編集の頼み方。今は Pro プランのみで、年末年始に Plus でも試用予定とのこと"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "0KcRn9F0CJk": {
+    "topic": "feature",
+    "summary": "視聴者から届いた Muse の使い方20件を紹介する動画。日本で正式に始まったボイスモードで声で使う事例が中心。",
+    "points": [
+      "ボイスモードで今日の予定や朝のニュースを聞く（声が苦手なことも紹介）",
+      "ふるさと納税、サンタからのメール、保育園の連絡を Muse に任せる",
+      "登山届の緊急連絡先、薬のリマインド、資格試験の対策に使う"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "2OIeY0T4Rrs": {
+    "topic": "feature",
+    "summary": "ChatGPT の新機能「Skydive」を実際に使ってみた感想の動画。",
+    "points": [
+      "ChatGPT の Skydive を試した結果を紹介"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "ohr9QodYzsM": {
+    "topic": "feature",
+    "summary": "Microsoft Copilot で4つの仕事を効率化する時短テクニックを紹介する動画。",
+    "points": [
+      "議事録の作成",
+      "タスク管理と定例会議の準備、メール返信の下書き",
+      "Excel のデータ分析"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "Y54DHH2D234": {
+    "topic": "feature",
+    "summary": "ChatGPT の「Skydive」の3日後に Anthropic が出した Claude の「クイックライト」（2026年12月17日）を紹介し、Skydive と同じ物差しで比べて使い分けを示す動画。",
+    "points": [
+      "クイックライトは、ほぼすべてのアプリでキーを押して話すと言葉がそのまま文字になる",
+      "Skydive は Mac の上位有料プランのみ、クイックライトは Mac・Windows とも無料プランから使える",
+      "Claude の4つの新機能（書く・書かせる・訳す・任せる）を整理し、AI に操作を任せるか自分の声で書くかで選ぶ"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "TWCpHDRwzSM": {
+    "topic": "feature",
+    "summary": "Obsidian と Claude Code を1年間使ってわかった活用法を解説する動画。",
+    "points": [
+      "Obsidian のノートと Claude Code を組み合わせた使い方を紹介"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "b498X1AK56g": {
+    "topic": "feature",
+    "summary": "Renoise のエージェントにチャットで頼むだけで、曲・歌詞・絵コンテ・動画まで作り、60秒のオリジナルアニメ MV を仕上げる流れを最初から見せる動画。",
+    "points": [
+      "曲はジャンル・テンポ・楽器・歌声の4つを書くだけで作る",
+      "MV の絵コンテは GPT Image 2.6 で、歌詞1行＝1カット",
+      "Seedance 2.5 で動画にする。まず1本だけ試してから仕上げる"
+    ],
+    "cats": [
+      "charanime",
+      "seedance"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "kzL7_3hF6Sw": {
+    "topic": "feature",
+    "summary": "Higgsfield で使える Seedance 2.6 の新機能、特に「Edit」機能を紹介する動画。2.5 から良くなった点、使い方（モードと設定）、2.5 との比較を検証。",
+    "points": [
+      "2.5 と 2.6 に同じ殺陣を作らせて比べる",
+      "30秒の CM を1回で作る",
+      "最後のカットだけ直したいときに Edit 機能で部分的に直す"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "q3BJJ1n_L_8": {
+    "topic": "feature",
+    "summary": "世界の人が実際にやっている Claude の使い方15個を、本物の画面と指示文つきで紹介する動画。",
+    "points": [
+      "Wi-Fi を速くする、電気代を下げる、車の不調の診断や値段交渉",
+      "仕事探しを任せる、テレビや子ども向けのアプリを作る、エージェントを同時に動かす",
+      "SD カードの写真の復元、サブスクの解約、DNA レポートを読む"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "hZ5Tf2dBizk": {
+    "topic": "feature",
+    "summary": "Gemini の「タスク」機能で、毎日のニュースチェックや仕事の情報収集を自動化する方法を紹介する動画。2026年11月から無料アカウントでも使える。",
+    "points": [
+      "一度頼んでおくと、Gemini が指定した Web などを定期的に確認してくれる",
+      "毎日の確認の手間を減らす「見張り役」として使う",
+      "無料アカウントでも使える"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "6nYeTx1YLXQ": {
+    "topic": "feature",
+    "summary": "Google の新モデル Gemini Helium（Gemini 4 Hydrogen の後継）について、Hydrogen と同じ賢さで出力トークンが4割以上少ない仕組みと、何十体も同時に動かす使い方を解説する動画。",
+    "points": [
+      "Hydrogen より速く安い（出力トークンが4割以上少ない）",
+      "大きなモデルが計画し、Helium を何十体も同時に動かす「並列のサブエージェント」",
+      "Gemini アプリと Gemini Agent での使われ方の変化"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "4ZY4284TzsI": {
+    "topic": "feature",
+    "summary": "GPT-6.3 Astra を中小企業の現場目線で検証し、編集ソフトを開かずに ChatGPT との対話だけでどこまで作れるかを6つのデモで試した動画。",
+    "points": [
+      "雑な相談から縦型リールを作る、スマホ動画を3D空間にする",
+      "Gemini Notebook の漫画マニュアルを音声付き動画にする、自社サイトの URL から45秒の CM を3パターン作る",
+      "SUNO の曲の MV や一人喋り動画の加工。利用枠3倍などの基本情報も"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "3_3Ra4Xw4Fw": {
+    "topic": "feature",
+    "summary": "Anthropic 公式が発表した「もういらない Claude Code の使い方」10個を解説する動画。",
+    "points": [
+      "「重要！」「絶対！」の念押しや「よく考えて」と頼むのはもういらない",
+      "CLAUDE.md に見れば分かることを書かない、許可ボタンを1個ずつ押さない",
+      "同じ会話で何回も直させない、先にスキルを作り込みすぎない、小さい仕事を横で見守らない"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "ablVHPY9ewQ": {
+    "topic": "feature",
+    "summary": "Orca と Grok Bot で「朝の情報係」を作り、AI が集めた候補を NotebookLM の音声解説で聴く手順を紹介する動画。",
+    "points": [
+      "毎朝6時に AI が情報の候補を集め、気になるものを NotebookLM の音声解説で聴く",
+      "Slack でニュースを5件頼む",
+      "Notion のタスクと取引先3社のメモを照らし合わせる"
+    ],
+    "cats": [
+      "gemini",
+      "grok"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "HjC71uXr8Ko": {
+    "topic": "feature",
+    "summary": "Gemini Live と ChatGPT の音声モードに同じ質問をして比べ、仕事や日常での使い分けを解説する動画。",
+    "points": [
+      "見積書のミスチェック",
+      "マンションのゴミ収集のお知らせの確認",
+      "年末の用事のスケジュール作成。得意分野が分かれた"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "yotlxWPSAPQ": {
+    "topic": "feature",
+    "summary": "Gemini アプリ（ウェブ版）で新モデル Gemini Helium を選ぶ方法と、X や公式で話題の使い方6つを同じ条件で試した結果を解説する動画。",
+    "points": [
+      "Helium を選ぶ場所と、無料の人は自動モードで選ばれるしくみ",
+      "太陽系のアニメーション、風船割りゲーム、立体のクリスマスツリーを作る",
+      "ページを3行にまとめる・敬語のメール・ちょうど50文字を試し、できた5つといまいちな1つを紹介"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "IkBRiERe4sM": {
+    "topic": "feature",
+    "summary": "Microsoft Copilot の使い方を、営業企画の1日を通して Outlook・Excel・Word の実際の画面で解説する動画。ChatGPT との違いや無料版と有料版の違いにも触れる。",
+    "points": [
+      "Outlook のメール、Excel のデータ、Word の文書作業を Copilot で効率化",
+      "Microsoft 365 Personal（個人向け）で実演",
+      "回答の確認ポイントもあわせて紹介"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "adUgTx22kTs": {
+    "topic": "feature",
+    "summary": "朝のライブ配信で、Kling 4.5 で10秒の動画を作り、同じ画像とプロンプトで Seedance でも作って見比べた動画。Skydive に操作を聞きながら進め、AI 活用の工夫も紹介。",
+    "points": [
+      "Kling 4.5 で、ショート用の縦動画の最初の1枚を作り直してからバトルシーンを作る",
+      "動画を作る前に秒数とクレジットを確認する",
+      "複数の AI で記憶を共有する工夫など、AI 活用を変えた5つのこと"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "mYB37nyFQNE": {
+    "topic": "feature",
+    "summary": "PC のファイル整理を、フォルダ分類に頼らず AI ツールで行う方法を紹介する動画。",
+    "points": [
+      "ファイル整理の基本ポイント3つ",
+      "AI ツールを使った整理方法",
+      "フォルダを不要にする AI 活用法"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "ry-JmN3hLxQ": {
+    "topic": "feature",
+    "summary": "日本で正式リリースされた Claude Duet（AI 秘書）の始め方と初期設定、具体的な使い方を初心者向けに解説する動画。",
+    "points": [
+      "Claude Duet の始め方と初期設定",
+      "具体的な使い方",
+      "日本で使う場合の注意点"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "j96YILMfQ0s": {
+    "topic": "feature",
+    "summary": "X の有料プランで使える Grok の仕事用画面「Grok Bot」に4つの仕事を任せ、返ってきた実物を見せる動画。",
+    "points": [
+      "X の1週間分の口コミ366件を集めて、表と今週の投稿ネタにする",
+      "商談前に業界のことを出典付きで調べ、同じ会話で PowerPoint 3枚にする",
+      "毎朝のまとめを届けてもらう。1つ約4〜11分、Premium 以上なら追加料金なし"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "tTqSAqvnuvE": {
+    "topic": "feature",
+    "summary": "Higgsfield の Seedance 2.6 で自作曲の妖怪ロックフェスのライブ MV を作り、歌のリップシンクとずれの直し方を検証した動画（Higgsfield 提供）。",
+    "points": [
+      "モードは参照・動画の編集・延長・文字だけの4つ。720p〜4K、720p 10秒で70クレジット（録画時点）",
+      "キャラシートと会場の環境デザインシートを役割ごとに渡し、曲を行で区切って前後1秒の余裕をつける。リップシンクはほぼ1回目で合った",
+      "生成された歌は作り直されているので元の曲を重ねて合わせる。編集で歌う人を入れ替え、延長でずれた所を作り直せる"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "K0n3yDc07qg": {
+    "topic": "feature",
+    "summary": "Higgsfield の Seedance 2.6 で、架空の朝の情報番組（街頭インタビュー・CM・ドラマ予告）を一人で作り、絵コンテとプロンプトを見比べて作り方を解説する動画（Higgsfield 提供）。",
+    "points": [
+      "30秒の CM はプロンプトを秒数で区切り、カメラの動きや後からロゴを入れる余白まで指定する",
+      "表情の演技やアクションのカメラワーク、雨や雪の表現を検証",
+      "キャラクターシートと構図のコツ、次に足す指示の考え方"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "Vy48NLi7YtY": {
+    "topic": "feature",
+    "summary": "Claude Code の基礎を、チャット AI との違いから導入・最初の操作まで初心者向けに実演する動画。",
+    "points": [
+      "インストールから起動、日本語で頼むまでの3ステップ",
+      "安全に使うための権限確認と3つのモード切り替え",
+      "最初に覚える基本操作5つ（/init・/compact・/clear など）"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "fHt58xRZpqA": {
+    "topic": "feature",
+    "summary": "無料の AI 作業アプリ「Orca」の使い方を、12月19日の最新版で基本から新機能までまとめた動画。Claude Code と Antigravity を並べて動かし、カフェのサイトを直す流れで実演。",
+    "points": [
+      "入れ方・最初の設定・画面の見方・2つの AI を並べる・ワークツリー・内蔵ブラウザで指さして直す",
+      "新機能：窓の分割、プラグインのマーケット、アカウントの自動切り替え、Orca Bots のフォルダ",
+      "止めた動画にメモして AI に送る機能も紹介"
+    ],
+    "summarizedAt": "2026-12-21"
+  },
+  "9vMLa57WeT0": {
+    "topic": "feature",
+    "summary": "ChatGPT Dots・Grok Bot・Claude Duet・Muse の4つの AI 秘書を、本質の3機能（ハートビート・きっかけ起動・VoiceLive）で比べる動画。",
+    "points": [
+      "AI 秘書に必要な3機能：ハートビート・きっかけ起動・VoiceLive",
+      "4ツールの強みと弱みを一覧で比較",
+      "使い始めの注意点と3機能の早見表"
+    ],
+    "summarizedAt": "2026-12-21"
   }
 };
