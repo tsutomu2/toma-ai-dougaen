@@ -8979,5 +8979,226 @@ window.SUMMARIES = {
       "使い始めの注意点と3機能の早見表"
     ],
     "summarizedAt": "2026-12-21"
+  },
+  "b5yGE5P0yEs": {
+    "topic": "other",
+    "summary": "MetaのAIエージェント「Muse」を無料で配る理由を、二面市場やネットワーク効果など経済学の考え方でゆっくり解説する動画。AmazonがMuseを締め出した背景も扱う。",
+    "points": [
+      "Museが普通のAIとどう違うか",
+      "広告会社が広告に使わないAIを配る理由",
+      "無料サービスの裏側を見抜くポイント"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "Hv4alX1Hv74": {
+    "topic": "feature",
+    "summary": "Metaの動画生成AI「Muse Video 2」を実際に使ってみる動画。全体のバランスがよく直感的に使えるので、初心者でも簡単に動画が作れると紹介している。",
+    "points": [
+      "Muse Video 2で動画を生成してみる",
+      "元の画像をうまく作れるとよい動画になる",
+      "使ったプロンプト例をnoteで公開"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "w-QTkUUQ0Vg": {
+    "topic": "feature",
+    "summary": "Metaが12月16日に発表した動画生成AI「Muse Video 2」で、発表から2日で世界中の人が作った作品を見ながら、できること・比較・値段・注意点を整理する動画。",
+    "points": [
+      "本物そっくりの人物や1人で作る映画など作例を紹介",
+      "言葉で指示して動画を直す編集",
+      "ほかの動画AIとの比較、使える場所と値段、うまくいかなかった声や「目印」の話"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "mso4CXcuYmw": {
+    "topic": "other",
+    "summary": "LINEで無料だった機能（メッセージ予約など）が次々と有料になっている状況と、その理由を解説する動画。",
+    "points": [
+      "メッセージ予約は無料のままだと送られない",
+      "無料機能の改悪と有料化の流れ",
+      "LINEが有料化を進める理由の考察"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "eVUgBaSjfP4": {
+    "topic": "other",
+    "summary": "西野亮廣さんがゲストと、生成AIを使ったSNSバズマーケティングやAI時代の生き方について話す対談動画。",
+    "points": [
+      "生成AIを使ったSNSでの発信",
+      "これまでの経験を武器にするAI活用の考え方"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "r12FUSt2VRY": {
+    "topic": "feature",
+    "summary": "AnthropicがClaudeに追加した大きな新機能8つを、11分で使いこなせるように紹介する動画。",
+    "points": [
+      "Claudeの新機能8つをまとめて紹介",
+      "短時間で使い方をつかめる構成",
+      "内容をまとめたPDFあり"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "Kj4OQVJzRI4": {
+    "topic": "feature",
+    "summary": "Google WorkspaceのBusinessプランで「Geminiエージェント」が追加料金なしで使えるようになったことを紹介し、有料のGemini Teamとの違い（料金・使える量・Antigravityの扱い）を実際の画面で比べる動画。",
+    "points": [
+      "Business（Starter・Standard・Plus）プランならGeminiエージェントが追加料金なし（Enterpriseは対象外）",
+      "Gemini Teamとの料金・使える量の違い",
+      "Antigravityを会社でたくさん使うならどちらがよいか"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "xfHeIRM_TMs": {
+    "topic": "feature",
+    "summary": "Codex・Antigravity・Claude Codeなど複数のAIをひとつの画面で使えるツール「Orca」を解説する動画。初期設定から、AIの役割分担、猫のGIFアニメ作り、図解入りスライドをPowerPointで個別に編集する方法まで実演する。",
+    "points": [
+      "Orcaで複数のAIを1画面で使い、使用量も確認できる",
+      "Claude CodeからほかのAIに画像生成を頼む流れ",
+      "図解の文字や矢印をPowerPointで個別に編集できるスライド作り"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "5pzd4g_EKp4": {
+    "topic": "feature",
+    "summary": "Googleが12月15日（日本時間）に発表した、新しい「Geminiエージェント」を紹介する動画。文字でも音声でも「ひとつの連続した会話」で頼め、毎朝のまとめや必要なときの通知で先回りしてくれる。",
+    "points": [
+      "Geminiアプリ左メニューの「Agent」タブから使う（米国など4か国で順次・無料）",
+      "毎朝メールとカレンダーから優先事項や予定の重なりをまとめる",
+      "未払いの請求書やダブルブッキングなどを必要なときだけ通知。Gemini 4 Liveのエージェント機能も"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "Guy8pMmRoEI": {
+    "topic": "other",
+    "summary": "Apple WatchのwatchOS 27.3の新機能を紹介する動画。Siriでのメール操作、試合前の通知、文字盤のカスタマイズ、ヘルスケアの生物学的年齢などを扱う。",
+    "points": [
+      "Siriでメール操作や試合前の通知",
+      "文字盤のカスタマイズとヘルスケア機能",
+      "Fitness+の新機能"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "RfyfAaME_QQ": {
+    "topic": "feature",
+    "summary": "CodexのGPT-6.3 AstraとUnreal Engine、Blender MCPを使って、里山で動植物を観察する3Dゲームを作る動画。リアルに作るための5つのポイントを、実際の指示と画面の変化で解説する。",
+    "points": [
+      "設定で有効にして使う「パーシステントモード」",
+      "生成AIで見本の画像・動画を作り、実機と比べる",
+      "Blender MCPのプロシージャルモデリングやGeometry Nodesで毛や羽毛を作る"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "XCrwC0_gKfY": {
+    "topic": "feature",
+    "summary": "ChatGPTの新機能「Skydive」で、話すだけでMacを操作できる様子を紹介し、従来のCodexと操作速度を比べる動画。",
+    "points": [
+      "話しかけるだけでMacを操作できる",
+      "従来のCodexとの操作速度の比較"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "mKqA9F8vDrQ": {
+    "topic": "feature",
+    "summary": "Anthropic公式の調査でわかった、Claude Codeを上手に使う上位1%の人の使い方TOP7を、初心者でも真似できるように解説する動画。",
+    "points": [
+      "頼むときに伝える「4つ」の型",
+      "確かめてほしい所や直すときの頼み方",
+      "決めたことをメモしてCLAUDE.mdに足す使い方"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "O2nxj6lBNqI": {
+    "topic": "feature",
+    "summary": "Claude Codeの便利な機能30個を、AI初心者向けに紹介する動画。仕事の生産性を上げる使い方をまとめている。",
+    "points": [
+      "Claude Codeの機能を30個まとめて紹介",
+      "初心者でも真似できる活用術"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "jmZwxepn_pY": {
+    "topic": "feature",
+    "summary": "Googleが12月14日（米国時間）に発表した「Geminiエージェント」を、公式の映像と発表内容で解説する動画（日本ではまだ使えないため実演なし）。日本で使えるか、無料か、他社との違いも整理する。",
+    "points": [
+      "毎朝のまとめと、請求書・ダブルブッキングなど必要なときだけの通知",
+      "カレンダー登録・返信の下書き・値段の見張り・お店への電話を代わりに行う",
+      "大事な操作の前の確認や専用の仮想マシンなど安心の仕組み、Meta Muse／Claude Duet／ChatGPT dotsとの違い"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "TurEhPEoi7w": {
+    "topic": "feature",
+    "summary": "旧NotebookLMの「Gemini Notebook」が、手元の資料からWordやExcelまで作れる実務向けAIエージェントに進化したことを、3ステップで紹介する動画。",
+    "points": [
+      "手元の資料をもとに実際のファイル（Word・Excel）を作れる",
+      "検索するだけでなく「制作デスク」として使う発想",
+      "3ステップの使い方"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "1f8LsRrNpgU": {
+    "topic": "feature",
+    "summary": "Claude CodeやCodexを1つの画面で使える無料アプリ「T3 Code」の使い方を紹介し、Claude Codeが書いた文章をCodexに確認してもらう作業をOrcaと比べる動画。",
+    "points": [
+      "インストール、スレッドでの依頼、差分の確認、コミットまでの基本操作",
+      "権限・同時依頼・スマホからの操作",
+      "別のAIに確認を頼む3つの方法をT3 CodeとOrcaで90回試して比較"
+    ],
+    "cats": [
+      "claude",
+      "chatgpt"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "69IJh4JQ1b4": {
+    "topic": "feature",
+    "summary": "AIに調べものを任せる「Deep Research」の使い方を10ステップで見せ、ChatGPT・Gemini・Claudeに同じ文で頼んで比べる動画。",
+    "points": [
+      "頼む文の書き方と、最初に出る「調べる計画」の直し方",
+      "かかった時間（5分以内〜16分ほど）や出典の数・見え方の違い",
+      "出典を自分で開いて確かめる方法と、無料でどこまで使えるか"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "Om0QVOWQC4E": {
+    "topic": "feature",
+    "summary": "GoogleのAI「Gemini 4」の使い方を初級・中級・上級の3段階でまとめる動画。4つのモデルの違いから、Google連携、Skill・Canvas・Deep Research・Notebook、Antigravityまで実際の画面で紹介する。",
+    "points": [
+      "初級：4つのモデル（Hydrogen／Neon／Carbon／Argon）の違い、カレンダー・Gmail・マップ連携、100ページのPDF読み込み",
+      "中級：Skill・Canvas・Deep Research・Notebook・クリエイティブ（Nano Banana 3など）",
+      "上級：タスクやAntigravity。個人のGemは12月17日に削除予定（スキルへ移行）"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "DIZWzo036w4": {
+    "topic": "feature",
+    "summary": "12月に出たAIの新機能から、無料やお試しで今すぐ触れる7つを「誰の何が楽になるか」で紹介する動画（各社の発表をもとにした整理で、チャンネルが自分で試した結果ではない）。",
+    "points": [
+      "無料のGeminiの中身が新しく（Gemini Helium）、MacのGeminiのcomputer use",
+      "ChatGPTのLive 1.2やSkydiveのお試し、Museとの音声会話（日本で開始）",
+      "Claudeのquick write（声で文章を打つ）やGoogleの親子向け学習ゲーム"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "Ko7Kl84Qtko": {
+    "topic": "feature",
+    "summary": "GrokとAIエージェント「Grok Bot」の公式アップデートを毎朝まとめる回（12月22日）。Botにコンピューターの消去ボタンが付いたことや、利用枠とデータ学習の許可の話を扱う。",
+    "points": [
+      "設定に「Erase computer」、@検索から未接続アプリを接続できる",
+      "データ学習を許可すると利用量がリセットされる仕組み",
+      "友達紹介の報酬が利用クレジットに"
+    ],
+    "summarizedAt": "2026-12-22"
+  },
+  "uRC0_KXOcqM": {
+    "topic": "feature",
+    "summary": "Grok Botで残高・支出・取引をチャットや新しいダッシュボードで確認できるようになったことを紹介する動画。「先月どうだった？」と聞くだけで支出の内訳や前月との比較、削れる出費の提案まで見せてくれる。",
+    "points": [
+      "チャットで月ごとの支出の内訳や前月比較を聞ける",
+      "新しいダッシュボードで残高・支出・取引を確認",
+      "つながるサービス、使える人と料金、日本で使えるか、安全面の注意"
+    ],
+    "summarizedAt": "2026-12-22"
   }
 };
