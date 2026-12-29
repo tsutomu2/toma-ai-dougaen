@@ -1,7 +1,7 @@
 // AI用語集。「用語集」タブに表示する。Claude が更新する。
 // cat: カテゴリ / kana: 読み / toma: とーまくんのひとこと（短く） / body: 説明 / match: 動画のタイトル・要約から探すときの言葉
 window.GLOSSARY = {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "cats": ["きほん", "使い方のコツ", "エージェント・開発", "画像・動画づくり", "料金・設定", "サービス名"],
   "terms": [
     { "term": "生成AI", "kana": "せいせいエーアイ", "cat": "きほん",
@@ -239,6 +239,10 @@ window.GLOSSARY = {
     { "term": "Grok Build", "kana": "グロックビルド", "cat": "エージェント・開発",
       "toma": "前は Cursor っていう名前だったんだよ。お引っ越しみたいだね、ふぁ〜。",
       "body": "プログラムを書く画面の中でAIに手伝ってもらう、エディタ型のAIツール。2026年11月30日に Cursor から名前が変わった。",
-      "match": ["Grok Build", "Cursor"] }
+      "match": ["Grok Build", "Cursor"] },
+    { "term": "Google AI Studio", "kana": "グーグルエーアイスタジオ", "cat": "サービス名",
+      "toma": "Gemini をためせる実験室みたいな所だよ。ぼくはお昼寝の実験がいいな、ふぁ〜。",
+      "body": "Google の、Gemini を試したりアプリを試作したりできるサービス。コードを書かずにアプリを作る「Build モード」や、APIキーの発行がある。",
+      "match": ["AI Studio"] }
   ]
 };
